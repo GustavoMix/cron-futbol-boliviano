@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generado_en": "2026-11-27T16:33:49-04:00",
+  "generado_en": "2026-11-28T15:27:06-04:00",
   "zona_horaria": "America/La_Paz",
   "resumen": {
     "fuentes_configuradas": 20,
@@ -8,7 +8,7 @@
     "fuentes_parciales": 0,
     "fuentes_con_error": 0,
     "tablas_extraidas": 19,
-    "noticias_extraidas": 164,
+    "noticias_extraidas": 171,
     "equipos_estructurados": 16
   },
   "fuentes": [
@@ -21,8 +21,8 @@
       "url_final": "https://fbf.com.bo/torneos/division-profesional/",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-11-27T16:33:07-04:00",
-      "duracion_ms": 708,
+      "actualizado_en": "2026-11-28T15:26:20-04:00",
+      "duracion_ms": 2932,
       "titulo_pagina": "División Profesional - FBF",
       "cantidad_tablas": 2,
       "cantidad_noticias": 5,
@@ -310,8 +310,8 @@
       "url_final": "https://fbf.com.bo/torneos/copa-simon-bolivar/",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-11-27T16:33:09-04:00",
-      "duracion_ms": 163,
+      "actualizado_en": "2026-11-28T15:26:21-04:00",
+      "duracion_ms": 265,
       "titulo_pagina": "Copa Simón Bolívar - FBF",
       "cantidad_tablas": 0,
       "cantidad_noticias": 6,
@@ -375,8 +375,8 @@
       "url_final": "https://fbf.com.bo/torneos/lig-nacional-sub-19/",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-11-27T16:33:10-04:00",
-      "duracion_ms": 223,
+      "actualizado_en": "2026-11-28T15:26:23-04:00",
+      "duracion_ms": 311,
       "titulo_pagina": "Lig. Nacional Sub-19 - FBF",
       "cantidad_tablas": 5,
       "cantidad_noticias": 6,
@@ -836,8 +836,8 @@
       "url_final": "https://fbf.com.bo/torneos/lig-nacional-sub-16/",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-11-27T16:33:12-04:00",
-      "duracion_ms": 198,
+      "actualizado_en": "2026-11-28T15:26:24-04:00",
+      "duracion_ms": 297,
       "titulo_pagina": "Lig. Nacional Sub-16 - FBF",
       "cantidad_tablas": 5,
       "cantidad_noticias": 6,
@@ -1205,8 +1205,8 @@
       "url_final": "https://fbf.com.bo/noticias/",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-11-27T16:33:13-04:00",
-      "duracion_ms": 162,
+      "actualizado_en": "2026-11-28T15:26:26-04:00",
+      "duracion_ms": 265,
       "titulo_pagina": "Noticias - FBF",
       "cantidad_tablas": 0,
       "cantidad_noticias": 2,
@@ -1247,8 +1247,8 @@
       "url_final": "https://fbf.com.bo/selecciones/absoluta/",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-11-27T16:33:14-04:00",
-      "duracion_ms": 150,
+      "actualizado_en": "2026-11-28T15:26:27-04:00",
+      "duracion_ms": 259,
       "titulo_pagina": "Absoluta - FBF",
       "cantidad_tablas": 0,
       "cantidad_noticias": 6,
@@ -1312,8 +1312,8 @@
       "url_final": "https://fbf.com.bo/selecciones/bolivia-femenina/",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-11-27T16:33:16-04:00",
-      "duracion_ms": 136,
+      "actualizado_en": "2026-11-28T15:26:29-04:00",
+      "duracion_ms": 258,
       "titulo_pagina": "Bolivia Femenina - FBF",
       "cantidad_tablas": 0,
       "cantidad_noticias": 6,
@@ -1377,8 +1377,8 @@
       "url_final": "https://fbf.com.bo/?s=futbol+playa",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-11-27T16:33:18-04:00",
-      "duracion_ms": 701,
+      "actualizado_en": "2026-11-28T15:26:36-04:00",
+      "duracion_ms": 6210,
       "titulo_pagina": "Has buscado futbol playa - FBF",
       "cantidad_tablas": 0,
       "cantidad_noticias": 12,
@@ -1484,8 +1484,8 @@
       "url_final": "https://www.bolivar.com.bo/Noticias",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-11-27T16:33:21-04:00",
-      "duracion_ms": 1817,
+      "actualizado_en": "2026-11-28T15:26:39-04:00",
+      "duracion_ms": 1451,
       "titulo_pagina": "Noticias | Club Bolivar de Bolivia",
       "cantidad_tablas": 0,
       "cantidad_noticias": 30,
@@ -1647,70 +1647,70 @@
           "titulo": "Bolívar vivió “5 minutos de terror” entre Tarija y el Valle",
           "url": "https://www.bolivar.com.bo/Noticias/2022-07-12/bolivar-vivio-5-minutos-de-terror-entre-tarija-y-el-valle",
           "fecha": null,
-          "resumen": "20121 veces leida"
+          "resumen": "20124 veces leida"
         },
         {
           "id": "9b93ff7e0cbb0aad",
           "titulo": "Comienza a derribarse el estadio de Bolívar",
           "url": "https://www.bolivar.com.bo/Noticias/2022-07-03/comienza-a-derribarse-el-estadio-de-bolivar",
           "fecha": null,
-          "resumen": "14924 veces leida"
+          "resumen": "14926 veces leida"
         },
         {
           "id": "240be845353bb24c",
           "titulo": "VESTUARIO A LOS GRITOS",
           "url": "https://www.bolivar.com.bo/Noticias/2023-05-01/vestuario-a-los-gritos",
           "fecha": null,
-          "resumen": "11774 veces leida"
+          "resumen": "11778 veces leida"
         },
         {
           "id": "007b6ff88ffbb603",
           "titulo": "Las declaraciones de Vaca incomodan en la Academia",
           "url": "https://www.bolivar.com.bo/Noticias/2022-08-19/las-declaraciones-de-vaca-incomodan-en-la-academia",
           "fecha": null,
-          "resumen": "11541 veces leida"
+          "resumen": "11546 veces leida"
         },
         {
           "id": "ef5c0c2cbff85bcb",
           "titulo": "Un City en Bolivia: Bolívar se transforma tras acuerdo con grupo multimillonario y pretende derribar gigantes",
           "url": "https://www.bolivar.com.bo/Noticias/2023-04-07/un-city-en-bolivia-bolivar-se-transforma-tras-acuerdo-con-grupo-multimillonario-y-pretende-derribar-gigantes",
           "fecha": null,
-          "resumen": "11136 veces leida"
+          "resumen": "11144 veces leida"
         },
         {
           "id": "2df421c8bef4acf9",
           "titulo": "La guía de la Copa Libertadores 2023: equipos, calendario, formato, grupos, TV y todo sobre el torneo",
           "url": "https://www.bolivar.com.bo/Noticias/2022-12-27/la-guia-de-la-copa-libertadores-2023-equipos-calendario-formato-grupos-tv-y-todo-sobre-el-torneo",
           "fecha": null,
-          "resumen": "9473 veces leida"
+          "resumen": "9475 veces leida"
         },
         {
           "id": "de790cdb669f57c1",
           "titulo": "Bolívar será el más perjudicado",
           "url": "https://www.bolivar.com.bo/Noticias/2022-09-20/bolivar-sera-el-mas-perjudicado",
           "fecha": null,
-          "resumen": "8876 veces leida"
+          "resumen": "8880 veces leida"
         },
         {
           "id": "f5411abfde454dcd",
           "titulo": "Exfiguras de Oriente: “Eliminamos y goleamos a Bolívar con gol diferencia”",
           "url": "https://www.bolivar.com.bo/Noticias/2022-05-25/exfiguras-de-oriente-eliminamos-y-goleamos-a-bolivar-con-gol-diferencia",
           "fecha": null,
-          "resumen": "8817 veces leida"
+          "resumen": "8820 veces leida"
         },
         {
           "id": "636ef78cf3fab775",
           "titulo": "Al Ahly llama a Bolívar y hay temor que castiguen a Sávio",
           "url": "https://www.bolivar.com.bo/Noticias/2022-10-14/al-ahly-llama-a-bolivar-y-hay-temor-que-castiguen-a-savio",
           "fecha": null,
-          "resumen": "8717 veces leida"
+          "resumen": "8726 veces leida"
         },
         {
           "id": "bee83c3b0201a707",
           "titulo": "Sol de América recibirá el 50% si transfieren a Da Costa",
           "url": "https://www.bolivar.com.bo/Noticias/2022-06-24/sol-de-america-recibira-el-50-si-transfieren-a-da-costa",
           "fecha": null,
-          "resumen": "8663 veces leida"
+          "resumen": "8669 veces leida"
         }
       ],
       "datos_estructurados": null,
@@ -1726,8 +1726,8 @@
       "url_final": "https://alwaysready.bo/noticias/",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-11-27T16:33:22-04:00",
-      "duracion_ms": 524,
+      "actualizado_en": "2026-11-28T15:26:41-04:00",
+      "duracion_ms": 783,
       "titulo_pagina": "Club Always Ready » Noticias",
       "cantidad_tablas": 0,
       "cantidad_noticias": 4,
@@ -1777,48 +1777,55 @@
       "url_final": "https://futbol.unitel.bo/",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-11-27T16:33:24-04:00",
-      "duracion_ms": 319,
+      "actualizado_en": "2026-11-28T15:26:42-04:00",
+      "duracion_ms": 409,
       "titulo_pagina": "A Todo Deporte - El punto de encuentro de todos los fanÃ¡ticos",
       "cantidad_tablas": 0,
-      "cantidad_noticias": 5,
+      "cantidad_noticias": 6,
       "cantidad_equipos": 0,
       "tablas": [],
       "secciones": [],
       "noticias": [
         {
+          "id": "59342a076e046ebf",
+          "titulo": "Palmeiras-Estudiantes, una vieja historia aviva la gran final de la Libertadores",
+          "url": "https://futbol.unitel.bo/copa-libertadores/palmeiras-estudiantes-una-vieja-historia-aviva-la-gran-final-de-la-libertadores-ID25151559",
+          "fecha": "Hace 3 horas",
+          "resumen": null
+        },
+        {
+          "id": "9ab953ce0493c1c5",
+          "titulo": "Palmeiras vs. Estudiantes: GuÃ­a completa de la final de la Copa Libertadores",
+          "url": "https://futbol.unitel.bo/futbol/palmeiras-vs-estudiantes-guia-completa-de-la-final-de-la-copa-libertadores-OC25143805",
+          "fecha": "27/11/2026 22:05",
+          "resumen": null
+        },
+        {
+          "id": "6b986fa4798dd5c9",
+          "titulo": "La reserva de Oriente Petrolero emprende viaje este viernes para enfrentar a Nacional PotosÃ­",
+          "url": "https://futbol.unitel.bo/division-profesional/la-reserva-de-oriente-petrolero-emprende-viaje-este-viernes-para-enfrentar-a-nacional-potosi-NC25143439",
+          "fecha": "27/11/2026 21:33",
+          "resumen": null
+        },
+        {
+          "id": "6981dad7be782da3",
+          "titulo": "Independiente de Sucre aplasta a Real Oruro por 4-1 y se acerca a la Copa Sudamericana",
+          "url": "https://futbol.unitel.bo/division-profesional/independiente-de-sucre-aplasta-a-real-oruro-por-4-1-y-se-acerca-a-la-copa-sudamericana-GC25144075",
+          "fecha": "27/11/2026 21:21",
+          "resumen": null
+        },
+        {
+          "id": "93ebea31996c690e",
+          "titulo": "Â¡IncreÃ­ble! Por demoras en los vuelos, ABB vs. Real Tomayapo terminarÃ¡ la madrugada del sÃ¡bado",
+          "url": "https://futbol.unitel.bo/division-profesional/increible-por-demoras-en-los-vuelos-abb-vs-real-tomayapo-terminara-la-madrugada-del-sabado-BC25142829",
+          "fecha": "27/11/2026 21:19",
+          "resumen": null
+        },
+        {
           "id": "a402d94290017a10",
           "titulo": "Tras golpear a un jugador, el Ã¡rbitro Jordy AlemÃ¡n es apartado el resto del aÃ±o por la ComisiÃ³n Arbitral",
           "url": "https://futbol.unitel.bo/division-profesional/tras-golpear-a-un-jugador-el-arbitro-jordy-aleman-es-apartado-el-resto-del-ano-por-la-comision-arbitral-LF25136481",
-          "fecha": "Hace 1 hora",
-          "resumen": null
-        },
-        {
-          "id": "6af3e902ca10896b",
-          "titulo": "Oriente Petrolero: Ronald Raldes fue agredido por barras en San Antonio",
-          "url": "https://futbol.unitel.bo/division-profesional/oriente-petrolero-ronald-raldes-fue-agredido-por-barras-en-san-antonio-DH25116252",
-          "fecha": "26/11/2026 19:41",
-          "resumen": null
-        },
-        {
-          "id": "2191349741648aab",
-          "titulo": "âNo hay plataâ: Jugadores de Oriente deciden no viajar a PotosÃ­ tras reuniÃ³n con Raldes",
-          "url": "https://futbol.unitel.bo/division-profesional/no-hay-plata-jugadores-de-oriente-deciden-no-viajar-a-potosi-tras-reunion-con-raldes-AH25112453",
-          "fecha": "26/11/2026 16:55",
-          "resumen": null
-        },
-        {
-          "id": "9eaf47ed286df2c0",
-          "titulo": "Cristian MartÃ­nez: Â¿QuiÃ©n es el arquero de Real PotosÃ­ que fue golpeado por Jordy AlemÃ¡n?",
-          "url": "https://futbol.unitel.bo/division-profesional/cristian-martinez-quien-es-el-arquero-de-real-potosi-que-fue-golpeado-por-jordy-aleman-KG25108332",
-          "fecha": "26/11/2026 14:59",
-          "resumen": null
-        },
-        {
-          "id": "7bac2c0761bc013a",
-          "titulo": "Confirmado: Lionel Messi estarÃ¡ en el partido de despedida de Carlos TÃ©vez",
-          "url": "https://futbol.unitel.bo/futbol/confirmado-lionel-messi-estara-en-el-partido-de-despedida-de-carlos-tevez-KG25109506",
-          "fecha": "26/11/2026 16:01",
+          "fecha": "27/11/2026 15:32",
           "resumen": null
         }
       ],
@@ -1835,26 +1842,96 @@
       "url_final": "https://diez.bo/",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-11-27T16:33:26-04:00",
-      "duracion_ms": 679,
+      "actualizado_en": "2026-11-28T15:26:44-04:00",
+      "duracion_ms": 436,
       "titulo_pagina": "DIEZ | Noticias deportivas de Bolivia y el mundo",
       "cantidad_tablas": 0,
-      "cantidad_noticias": 16,
+      "cantidad_noticias": 19,
       "cantidad_equipos": 0,
       "tablas": [],
       "secciones": [],
       "noticias": [
         {
-          "id": "cacfb65e09372e0a",
-          "titulo": "¡Final del sueño! Bolivia cae ante Marruecos y queda eliminada del Mundial de Talla Baja (7-2)",
-          "url": "https://diez.bo/multideportivo/mundial-de-talla-baja-bolivia-suena-con-la-final-ante-marruecos-0-0_1795802371",
+          "id": "8948004fd4eb5558",
+          "titulo": "Ronald Raldes rompe el silencio: la deuda que recibió en Oriente, la pandemia y los problemas que marcaron su gestión",
+          "url": "https://diez.bo/futbol/ronald-raldes-rompe-el-silencio-la-deuda-que-recibio-en-oriente-la-pandemia-y-los-problemas-que-marcaron-su-gestion_1795883578",
           "fecha": null,
-          "resumen": "La selección boliviana de talla baja busca meterse en la gran final del Mundial ante el anfitrión Marruecos. Seguí la transmisión en vivo del partido."
+          "resumen": "En una entrevista exclusiva con DIEZ, el presidente de Oriente Petrolero habló sobre la situación económica de la institución, aseguró que recibió una deuda de aproximadamente 3,5 millones de dólares y explicó cómo la pandemia, los problemas impositivos y las diferencias internas complicaron sus dos gestiones al frente del club."
         },
         {
-          "id": "4ad0b82241365cc8",
-          "titulo": "Oriente espera un milagro, mientras la reserva se alista para viajar",
-          "url": "https://diez.bo/futbol/oriente-espera-un-milagro-mientras-la-reserva-se-alista-para-viajar_1795788906",
+          "id": "140190c733e12bdc",
+          "titulo": "Ronald Raldes revela que le ofrecieron inversionistas para Oriente, pero nunca supo quiénes eran",
+          "url": "https://diez.bo/futbol/ronald-raldes-revela-que-le-ofrecieron-inversionistas-para-oriente-pero-nunca-supo-quienes-eran_1795884233",
+          "fecha": null,
+          "resumen": null
+        },
+        {
+          "id": "9d25499d2d24ff66",
+          "titulo": "La reserva de Oriente va por la heroica ante Nacional en Potosí",
+          "url": "https://diez.bo/futbol/la-reserva-de-oriente-va-por-la-heroica-ante-nacional-en-potosi_1795844331",
+          "fecha": null,
+          "resumen": null
+        },
+        {
+          "id": "29ea8132be5b0328",
+          "titulo": ". Palmeiras y Estudiantes van por la gloria eterna en una final histórica de Libertadores",
+          "url": "https://diez.bo/futbol/palmeiras-y-estudiantes-van-por-la-gloria-eterna-en-una-final-historica-de-libertadores_1795844975",
+          "fecha": null,
+          "resumen": null
+        },
+        {
+          "id": "10e56eb85007ec21",
+          "titulo": "Guabirá quiere dar pasos agigantados hacia la clasificación a costa de la ‘U’",
+          "url": "https://diez.bo/futbol/guabira-quiere-dar-pasos-agigantados-hacia-la-clasificacion-a-costa-de-la-u_1795844504",
+          "fecha": null,
+          "resumen": null
+        },
+        {
+          "id": "d89106237c204ad6",
+          "titulo": "Blooming busca recuperación y apelará a su gente el domingo",
+          "url": "https://diez.bo/futbol/blooming-busca-recuperacion-y-apelara-a-su-gente-el-domingo_1795844420",
+          "fecha": null,
+          "resumen": null
+        },
+        {
+          "id": "f8d54470adb639c1",
+          "titulo": "La injusta observación que golpeó a Bolivia en el Mundial",
+          "url": "https://diez.bo/futbol/la-injusta-observacion-que-golpeo-a-bolivia-en-el-mundial_1795844598",
+          "fecha": null,
+          "resumen": null
+        },
+        {
+          "id": "aaf98a1fdac1f095",
+          "titulo": "Bolivia y Argentina se enfrentarán por el tercer puesto del Mundial de Talla Baja",
+          "url": "https://diez.bo/multideportivo/bolivia-y-argentina-se-enfrentaran-por-el-tercer-puesto-del-mundial-de-talla-baja_1795824208",
+          "fecha": null,
+          "resumen": "Ambas selecciones quedaron fuera de la final. La Albiceleste perdió 4-1 ante Paraguay, mientras que la Verde cayó frente al anfitrión Marruecos."
+        },
+        {
+          "id": "16cf3a879df8491f",
+          "titulo": "Uruguay aplastó a Bolivia por 8-0 en un amistoso femenino en Santa Cruz",
+          "url": "https://diez.bo/futbol/uruguay-aplasto-a-bolivia-por-8-0-en-un-amistoso-femenino-en-santa-cruz_1795844814",
+          "fecha": null,
+          "resumen": null
+        },
+        {
+          "id": "b6f7f9b0d0f7d5ce",
+          "titulo": "Bolivia de talla baja sufrió una goleada ante Marruecos, pero luchó hasta el final",
+          "url": "https://diez.bo/multideportivo/bolivia-de-talla-baja-sufrio-una-goleada-ante-marruecos-pero-lucho-hasta-el-final_1795811880",
+          "fecha": null,
+          "resumen": null
+        },
+        {
+          "id": "4e7992e4dfc978d9",
+          "titulo": "ABB sale del descenso directo y hunde a Real Tomayapo en el indirecto",
+          "url": "https://diez.bo/futbol/abb-sale-del-descenso-directo-y-hunde-a-real-tomayapo-en-el-indirecto_1795838918",
+          "fecha": null,
+          "resumen": null
+        },
+        {
+          "id": "4202c1e80ad68728",
+          "titulo": "Independiente goleó a Real Oruro y se mete en la pelea internacional",
+          "url": "https://diez.bo/futbol/independiente-goleo-a-real-oruro-y-se-mete-en-la-pelea-internacional_1795828083",
           "fecha": null,
           "resumen": null
         },
@@ -1866,39 +1943,11 @@
           "resumen": null
         },
         {
-          "id": "468b8e391088422f",
-          "titulo": "ABB rechaza la reprogramación ante Real Tomayapo y denuncia conflictos de intereses",
-          "url": "https://diez.bo/futbol/abb-rechaza-la-reprogramacion-ante-real-tomayapo-y-denuncia-conflictos-de-intereses_1795807582",
-          "fecha": null,
-          "resumen": null
-        },
-        {
-          "id": "07a5f8d02943a4cb",
-          "titulo": "La barra de Oriente convoca a una concentración y exige la renuncia de Raldes",
-          "url": "https://diez.bo/futbol/la-barra-de-oriente-convoca-a-una-concentracion-y-exige-la-renuncia-de-raldes_1795794229",
-          "fecha": null,
-          "resumen": null
-        },
-        {
-          "id": "9c0b86d3d6204704",
-          "titulo": "ABB vs. Real Tomayapo cambia de horario por vuelo demorado",
-          "url": "https://diez.bo/futbol/abb-vs-real-tomayapo-cambia-de-horario-por-vuelo-demorado_1795803899",
-          "fecha": null,
-          "resumen": null
-        },
-        {
           "id": "57f4e14f8bda1b96",
           "titulo": "Tensión en Oriente: Ronald Raldes fue agredido en la sede del club",
           "url": "https://diez.bo/fuera-de-juego/tension-en-oriente-ronald-raldes-fue-agredido-en-la-sede-del-club_1795734223",
           "fecha": null,
           "resumen": null
-        },
-        {
-          "id": "c41729a84ef23f36",
-          "titulo": "“Dios quiso que sea así”: DT de Bolivia, tras el drama ante Colombia",
-          "url": "https://diez.bo/futbol/dios-quiso-que-sea-asi-dt-de-bolivia-tras-el-drama-ante-colombia_1795783963",
-          "fecha": null,
-          "resumen": "Julio César Lavadenz, director técnico de la selección boliviana de talla baja, valoró la clasificación a las semifinales del Mundial tras superar a Colombia en los penales. La Verde se impuso luego de igualar 2-2 en el tiempo reglamentario y ahora enfrentará a Marruecos."
         },
         {
           "id": "99bad39658ddd128",
@@ -1908,30 +1957,9 @@
           "resumen": null
         },
         {
-          "id": "6dc98583be809f40",
-          "titulo": "Oriente viajará a Potosí con jugadores de la reserva",
-          "url": "https://diez.bo/futbol/oriente-prepara-un-equipo-mixto-para-enfrentar-a-nacional-potosi_1795729276",
-          "fecha": null,
-          "resumen": null
-        },
-        {
           "id": "47b01be42c109b4f",
           "titulo": "Blooming recupera a cuatro jugadores para recibir a San Antonio",
           "url": "https://diez.bo/futbol/blooming-recupera-a-cuatro-jugadores-para-recibir-a-san-antonio_1795704760",
-          "fecha": null,
-          "resumen": null
-        },
-        {
-          "id": "5443a344ba573e97",
-          "titulo": "La Fórmula Uno aterriza en Catar bajo la sombra de la guerra en Oriente Medio",
-          "url": "https://diez.bo/multideportivo/la-formula-uno-aterriza-en-catar-bajo-la-sombra-de-la-guerra-en-oriente-medio_1795744786",
-          "fecha": null,
-          "resumen": null
-        },
-        {
-          "id": "eea9a1f70d075070",
-          "titulo": "“Oriente es un paciente en terapia intensiva”: el duro diagnóstico de ‘Choco’ Antelo",
-          "url": "https://diez.bo/futbol/oriente-es-un-paciente-en-terapia-intensiva-el-duro-diagnostico-del-choco-antelo_1795622102",
           "fecha": null,
           "resumen": null
         },
@@ -1970,8 +1998,8 @@
       "url_final": "https://www.reduno.com.bo/tag/futbol-boliviano",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-11-27T16:33:27-04:00",
-      "duracion_ms": 392,
+      "actualizado_en": "2026-11-28T15:26:46-04:00",
+      "duracion_ms": 269,
       "titulo_pagina": "Fútbol boliviano: Últimas noticias | Red Uno de Bolivia",
       "cantidad_tablas": 0,
       "cantidad_noticias": 23,
@@ -2154,8 +2182,8 @@
       "url_final": "https://deportes.reduno.com.bo/html/v3/htmlCenter/data/deportes/futbol/bolivia/statsCenter/teamsList.json",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-11-27T16:33:32-04:00",
-      "duracion_ms": 3699,
+      "actualizado_en": "2026-11-28T15:26:51-04:00",
+      "duracion_ms": 4120,
       "titulo_pagina": "Datos estructurados del fútbol boliviano",
       "cantidad_tablas": 0,
       "cantidad_noticias": 0,
@@ -2230,7 +2258,7 @@
                   "qty": 0
                 },
                 "goals": {
-                  "qty": 38
+                  "qty": 39
                 },
                 "correctPasses": {
                   "qty": 5
@@ -2248,7 +2276,7 @@
                   "qty": 8
                 },
                 "shots": {
-                  "qty": 39
+                  "qty": 40
                 },
                 "shotsOnTarget": {
                   "qty": 0
@@ -2266,7 +2294,7 @@
                   "qty": 0
                 },
                 "yellowCards": {
-                  "qty": 69
+                  "qty": 71
                 }
               },
               "players": {
@@ -2291,10 +2319,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 161
+                      "qty": 189
                     },
                     "matches": {
-                      "qty": 8
+                      "qty": 9
                     },
                     "assists": {
                       "qty": 0
@@ -2367,10 +2395,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 2091
+                      "qty": 2187
                     },
                     "matches": {
-                      "qty": 24
+                      "qty": 25
                     },
                     "assists": {
                       "qty": 1
@@ -2418,7 +2446,7 @@
                       "qty": 0
                     },
                     "yellowCards": {
-                      "qty": 10
+                      "qty": 11
                     }
                   }
                 },
@@ -2595,10 +2623,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 482
+                      "qty": 496
                     },
                     "matches": {
-                      "qty": 11
+                      "qty": 12
                     },
                     "assists": {
                       "qty": 0
@@ -2671,10 +2699,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 128
+                      "qty": 142
                     },
                     "matches": {
-                      "qty": 7
+                      "qty": 8
                     },
                     "assists": {
                       "qty": 0
@@ -3127,10 +3155,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 2168
+                      "qty": 2264
                     },
                     "matches": {
-                      "qty": 22
+                      "qty": 23
                     },
                     "assists": {
                       "qty": 0
@@ -3279,10 +3307,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 330
+                      "qty": 360
                     },
                     "matches": {
-                      "qty": 11
+                      "qty": 12
                     },
                     "assists": {
                       "qty": 0
@@ -3355,10 +3383,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 2223
+                      "qty": 2305
                     },
                     "matches": {
-                      "qty": 25
+                      "qty": 26
                     },
                     "assists": {
                       "qty": 0
@@ -3431,10 +3459,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 1391
+                      "qty": 1473
                     },
                     "matches": {
-                      "qty": 22
+                      "qty": 23
                     },
                     "assists": {
                       "qty": 2
@@ -3449,7 +3477,7 @@
                       "qty": 0
                     },
                     "goals": {
-                      "qty": 4
+                      "qty": 5
                     },
                     "correctPasses": {
                       "qty": 2
@@ -3467,7 +3495,7 @@
                       "qty": 1
                     },
                     "shots": {
-                      "qty": 4
+                      "qty": 5
                     },
                     "shotsOnTarget": {
                       "qty": 0
@@ -3583,10 +3611,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 896
+                      "qty": 992
                     },
                     "matches": {
-                      "qty": 12
+                      "qty": 13
                     },
                     "assists": {
                       "qty": 0
@@ -3634,7 +3662,7 @@
                       "qty": 0
                     },
                     "yellowCards": {
-                      "qty": 2
+                      "qty": 3
                     }
                   }
                 },
@@ -4191,10 +4219,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 955
+                      "qty": 1021
                     },
                     "matches": {
-                      "qty": 19
+                      "qty": 20
                     },
                     "assists": {
                       "qty": 0
@@ -4495,10 +4523,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 316
+                      "qty": 384
                     },
                     "matches": {
-                      "qty": 7
+                      "qty": 8
                     },
                     "assists": {
                       "qty": 0
@@ -4571,10 +4599,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 1361
+                      "qty": 1457
                     },
                     "matches": {
-                      "qty": 15
+                      "qty": 16
                     },
                     "assists": {
                       "qty": 0
@@ -4647,10 +4675,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 689
+                      "qty": 785
                     },
                     "matches": {
-                      "qty": 11
+                      "qty": 12
                     },
                     "assists": {
                       "qty": 0
@@ -4875,10 +4903,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 430
+                      "qty": 452
                     },
                     "matches": {
-                      "qty": 13
+                      "qty": 14
                     },
                     "assists": {
                       "qty": 0
@@ -5179,10 +5207,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 243
+                      "qty": 317
                     },
                     "matches": {
-                      "qty": 6
+                      "qty": 7
                     },
                     "assists": {
                       "qty": 0
@@ -5255,10 +5283,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 2013
+                      "qty": 2109
                     },
                     "matches": {
-                      "qty": 24
+                      "qty": 25
                     },
                     "assists": {
                       "qty": 0
@@ -26214,7 +26242,7 @@
                   "qty": 0
                 },
                 "goals": {
-                  "qty": 34
+                  "qty": 38
                 },
                 "correctPasses": {
                   "qty": 5
@@ -26232,7 +26260,7 @@
                   "qty": 9
                 },
                 "shots": {
-                  "qty": 30
+                  "qty": 34
                 },
                 "shotsOnTarget": {
                   "qty": 0
@@ -26250,7 +26278,7 @@
                   "qty": 0
                 },
                 "yellowCards": {
-                  "qty": 73
+                  "qty": 74
                 }
               },
               "players": {
@@ -26351,10 +26379,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 1630
+                      "qty": 1677
                     },
                     "matches": {
-                      "qty": 24
+                      "qty": 25
                     },
                     "assists": {
                       "qty": 0
@@ -26579,10 +26607,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 1516
+                      "qty": 1609
                     },
                     "matches": {
-                      "qty": 16
+                      "qty": 17
                     },
                     "assists": {
                       "qty": 0
@@ -26807,10 +26835,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 550
+                      "qty": 643
                     },
                     "matches": {
-                      "qty": 13
+                      "qty": 14
                     },
                     "assists": {
                       "qty": 0
@@ -26825,7 +26853,7 @@
                       "qty": 0
                     },
                     "goals": {
-                      "qty": 0
+                      "qty": 1
                     },
                     "correctPasses": {
                       "qty": 0
@@ -26843,7 +26871,7 @@
                       "qty": 0
                     },
                     "shots": {
-                      "qty": 0
+                      "qty": 1
                     },
                     "shotsOnTarget": {
                       "qty": 0
@@ -26959,10 +26987,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 4
+                      "qty": 7
                     },
                     "matches": {
-                      "qty": 1
+                      "qty": 2
                     },
                     "assists": {
                       "qty": 0
@@ -27035,10 +27063,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 1785
+                      "qty": 1878
                     },
                     "matches": {
-                      "qty": 18
+                      "qty": 19
                     },
                     "assists": {
                       "qty": 0
@@ -27111,10 +27139,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 2097
+                      "qty": 2131
                     },
                     "matches": {
-                      "qty": 26
+                      "qty": 27
                     },
                     "assists": {
                       "qty": 2
@@ -27129,7 +27157,7 @@
                       "qty": 0
                     },
                     "goals": {
-                      "qty": 13
+                      "qty": 14
                     },
                     "correctPasses": {
                       "qty": 2
@@ -27147,7 +27175,7 @@
                       "qty": 0
                     },
                     "shots": {
-                      "qty": 13
+                      "qty": 14
                     },
                     "shotsOnTarget": {
                       "qty": 0
@@ -27415,10 +27443,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 1306
+                      "qty": 1399
                     },
                     "matches": {
-                      "qty": 14
+                      "qty": 15
                     },
                     "assists": {
                       "qty": 0
@@ -27491,10 +27519,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 889
+                      "qty": 979
                     },
                     "matches": {
-                      "qty": 18
+                      "qty": 19
                     },
                     "assists": {
                       "qty": 0
@@ -27509,7 +27537,7 @@
                       "qty": 0
                     },
                     "goals": {
-                      "qty": 5
+                      "qty": 6
                     },
                     "correctPasses": {
                       "qty": 0
@@ -27527,7 +27555,7 @@
                       "qty": 1
                     },
                     "shots": {
-                      "qty": 5
+                      "qty": 6
                     },
                     "shotsOnTarget": {
                       "qty": 0
@@ -27554,7 +27582,7 @@
                     "order": 18,
                     "country": "Bolivia",
                     "birthdate": "2005-11-22",
-                    "age": 20,
+                    "age": 21,
                     "name": {
                       "first": "Joshua",
                       "middle": null,
@@ -27567,10 +27595,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 0
+                      "qty": 12
                     },
                     "matches": {
-                      "qty": 0
+                      "qty": 1
                     },
                     "assists": {
                       "qty": 0
@@ -27795,10 +27823,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 628
+                      "qty": 709
                     },
                     "matches": {
-                      "qty": 14
+                      "qty": 15
                     },
                     "assists": {
                       "qty": 0
@@ -27813,7 +27841,7 @@
                       "qty": 0
                     },
                     "goals": {
-                      "qty": 0
+                      "qty": 1
                     },
                     "correctPasses": {
                       "qty": 0
@@ -27831,7 +27859,7 @@
                       "qty": 0
                     },
                     "shots": {
-                      "qty": 0
+                      "qty": 1
                     },
                     "shotsOnTarget": {
                       "qty": 0
@@ -27947,10 +27975,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 147
+                      "qty": 240
                     },
                     "matches": {
-                      "qty": 3
+                      "qty": 4
                     },
                     "assists": {
                       "qty": 0
@@ -28631,10 +28659,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 2069
+                      "qty": 2115
                     },
                     "matches": {
-                      "qty": 24
+                      "qty": 25
                     },
                     "assists": {
                       "qty": 0
@@ -29239,10 +29267,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 762
+                      "qty": 855
                     },
                     "matches": {
-                      "qty": 13
+                      "qty": 14
                     },
                     "assists": {
                       "qty": 0
@@ -29290,7 +29318,7 @@
                       "qty": 0
                     },
                     "yellowCards": {
-                      "qty": 1
+                      "qty": 2
                     }
                   }
                 },
@@ -29467,10 +29495,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 821
+                      "qty": 868
                     },
                     "matches": {
-                      "qty": 13
+                      "qty": 14
                     },
                     "assists": {
                       "qty": 0
@@ -30075,10 +30103,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 637
+                      "qty": 730
                     },
                     "matches": {
-                      "qty": 7
+                      "qty": 8
                     },
                     "assists": {
                       "qty": 0
@@ -30151,10 +30179,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 804
+                      "qty": 816
                     },
                     "matches": {
-                      "qty": 12
+                      "qty": 13
                     },
                     "assists": {
                       "qty": 0
@@ -41182,7 +41210,7 @@
                   "qty": 0
                 },
                 "yellowCards": {
-                  "qty": 54
+                  "qty": 58
                 }
               },
               "players": {
@@ -42271,10 +42299,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 913
+                      "qty": 1009
                     },
                     "matches": {
-                      "qty": 14
+                      "qty": 15
                     },
                     "assists": {
                       "qty": 1
@@ -42499,10 +42527,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 1594
+                      "qty": 1690
                     },
                     "matches": {
-                      "qty": 16
+                      "qty": 17
                     },
                     "assists": {
                       "qty": 0
@@ -42575,10 +42603,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 1350
+                      "qty": 1446
                     },
                     "matches": {
-                      "qty": 18
+                      "qty": 19
                     },
                     "assists": {
                       "qty": 0
@@ -42626,7 +42654,7 @@
                       "qty": 0
                     },
                     "yellowCards": {
-                      "qty": 1
+                      "qty": 2
                     }
                   }
                 },
@@ -42651,10 +42679,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 1262
+                      "qty": 1296
                     },
                     "matches": {
-                      "qty": 18
+                      "qty": 19
                     },
                     "assists": {
                       "qty": 0
@@ -42955,10 +42983,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 930
+                      "qty": 992
                     },
                     "matches": {
-                      "qty": 15
+                      "qty": 16
                     },
                     "assists": {
                       "qty": 0
@@ -43006,7 +43034,7 @@
                       "qty": 0
                     },
                     "yellowCards": {
-                      "qty": 3
+                      "qty": 4
                     }
                   }
                 },
@@ -43107,10 +43135,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 1292
+                      "qty": 1377
                     },
                     "matches": {
-                      "qty": 18
+                      "qty": 19
                     },
                     "assists": {
                       "qty": 0
@@ -43158,7 +43186,7 @@
                       "qty": 0
                     },
                     "yellowCards": {
-                      "qty": 3
+                      "qty": 4
                     }
                   }
                 },
@@ -43487,10 +43515,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 1080
+                      "qty": 1176
                     },
                     "matches": {
-                      "qty": 14
+                      "qty": 15
                     },
                     "assists": {
                       "qty": 0
@@ -43563,10 +43591,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 269
+                      "qty": 297
                     },
                     "matches": {
-                      "qty": 5
+                      "qty": 6
                     },
                     "assists": {
                       "qty": 0
@@ -43715,10 +43743,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 609
+                      "qty": 637
                     },
                     "matches": {
-                      "qty": 11
+                      "qty": 12
                     },
                     "assists": {
                       "qty": 0
@@ -43791,10 +43819,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 273
+                      "qty": 335
                     },
                     "matches": {
-                      "qty": 6
+                      "qty": 7
                     },
                     "assists": {
                       "qty": 0
@@ -44095,10 +44123,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 1487
+                      "qty": 1555
                     },
                     "matches": {
-                      "qty": 18
+                      "qty": 19
                     },
                     "assists": {
                       "qty": 0
@@ -44323,10 +44351,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 1899
+                      "qty": 1995
                     },
                     "matches": {
-                      "qty": 19
+                      "qty": 20
                     },
                     "assists": {
                       "qty": 0
@@ -44475,10 +44503,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 936
+                      "qty": 1032
                     },
                     "matches": {
-                      "qty": 13
+                      "qty": 14
                     },
                     "assists": {
                       "qty": 0
@@ -44526,7 +44554,7 @@
                       "qty": 0
                     },
                     "yellowCards": {
-                      "qty": 3
+                      "qty": 4
                     }
                   }
                 },
@@ -44627,10 +44655,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 552
+                      "qty": 563
                     },
                     "matches": {
-                      "qty": 8
+                      "qty": 9
                     },
                     "assists": {
                       "qty": 0
@@ -44779,10 +44807,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 1037
+                      "qty": 1105
                     },
                     "matches": {
-                      "qty": 13
+                      "qty": 14
                     },
                     "assists": {
                       "qty": 0
@@ -44931,10 +44959,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 1220
+                      "qty": 1254
                     },
                     "matches": {
-                      "qty": 18
+                      "qty": 19
                     },
                     "assists": {
                       "qty": 0
@@ -51718,7 +51746,7 @@
                   "qty": 0
                 },
                 "goals": {
-                  "qty": 41
+                  "qty": 42
                 },
                 "correctPasses": {
                   "qty": 8
@@ -51733,7 +51761,7 @@
                   "qty": 0
                 },
                 "redCards": {
-                  "qty": 9
+                  "qty": 10
                 },
                 "shots": {
                   "qty": 41
@@ -51754,7 +51782,7 @@
                   "qty": 0
                 },
                 "yellowCards": {
-                  "qty": 70
+                  "qty": 73
                 }
               },
               "players": {
@@ -51855,10 +51883,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 1177
+                      "qty": 1270
                     },
                     "matches": {
-                      "qty": 12
+                      "qty": 13
                     },
                     "assists": {
                       "qty": 0
@@ -52007,10 +52035,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 343
+                      "qty": 359
                     },
                     "matches": {
-                      "qty": 7
+                      "qty": 8
                     },
                     "assists": {
                       "qty": 0
@@ -52311,10 +52339,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 1510
+                      "qty": 1603
                     },
                     "matches": {
-                      "qty": 19
+                      "qty": 20
                     },
                     "assists": {
                       "qty": 1
@@ -52362,7 +52390,7 @@
                       "qty": 0
                     },
                     "yellowCards": {
-                      "qty": 2
+                      "qty": 3
                     }
                   }
                 },
@@ -52387,10 +52415,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 625
+                      "qty": 702
                     },
                     "matches": {
-                      "qty": 7
+                      "qty": 8
                     },
                     "assists": {
                       "qty": 0
@@ -52539,10 +52567,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 1248
+                      "qty": 1316
                     },
                     "matches": {
-                      "qty": 19
+                      "qty": 20
                     },
                     "assists": {
                       "qty": 0
@@ -52572,7 +52600,7 @@
                       "qty": 0
                     },
                     "redCards": {
-                      "qty": 0
+                      "qty": 1
                     },
                     "shots": {
                       "qty": 2
@@ -52691,10 +52719,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 1373
+                      "qty": 1466
                     },
                     "matches": {
-                      "qty": 15
+                      "qty": 16
                     },
                     "assists": {
                       "qty": 0
@@ -52919,10 +52947,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 990
+                      "qty": 1083
                     },
                     "matches": {
-                      "qty": 14
+                      "qty": 15
                     },
                     "assists": {
                       "qty": 1
@@ -52970,7 +52998,7 @@
                       "qty": 0
                     },
                     "yellowCards": {
-                      "qty": 1
+                      "qty": 2
                     }
                   }
                 },
@@ -52995,10 +53023,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 1439
+                      "qty": 1461
                     },
                     "matches": {
-                      "qty": 21
+                      "qty": 22
                     },
                     "assists": {
                       "qty": 0
@@ -53071,10 +53099,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 411
+                      "qty": 482
                     },
                     "matches": {
-                      "qty": 10
+                      "qty": 11
                     },
                     "assists": {
                       "qty": 0
@@ -53679,10 +53707,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 1348
+                      "qty": 1425
                     },
                     "matches": {
-                      "qty": 24
+                      "qty": 25
                     },
                     "assists": {
                       "qty": 0
@@ -53755,10 +53783,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 364
+                      "qty": 457
                     },
                     "matches": {
-                      "qty": 11
+                      "qty": 12
                     },
                     "assists": {
                       "qty": 0
@@ -53970,7 +53998,7 @@
                     "order": 30,
                     "country": "Bolivia",
                     "birthdate": "1998-11-27",
-                    "age": 27,
+                    "age": 28,
                     "name": {
                       "first": "Israel",
                       "middle": null,
@@ -54059,10 +54087,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 783
+                      "qty": 816
                     },
                     "matches": {
-                      "qty": 12
+                      "qty": 13
                     },
                     "assists": {
                       "qty": 1
@@ -54363,10 +54391,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 1282
+                      "qty": 1353
                     },
                     "matches": {
-                      "qty": 20
+                      "qty": 21
                     },
                     "assists": {
                       "qty": 1
@@ -54515,10 +54543,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 1866
+                      "qty": 1926
                     },
                     "matches": {
-                      "qty": 24
+                      "qty": 25
                     },
                     "assists": {
                       "qty": 1
@@ -54566,7 +54594,7 @@
                       "qty": 0
                     },
                     "yellowCards": {
-                      "qty": 9
+                      "qty": 10
                     }
                   }
                 },
@@ -54591,10 +54619,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 496
+                      "qty": 512
                     },
                     "matches": {
-                      "qty": 9
+                      "qty": 10
                     },
                     "assists": {
                       "qty": 0
@@ -54819,10 +54847,10 @@
                   },
                   "summary": {
                     "minutesPlayed": {
-                      "qty": 1018
+                      "qty": 1040
                     },
                     "matches": {
-                      "qty": 18
+                      "qty": 19
                     },
                     "assists": {
                       "qty": 0
@@ -58948,8 +58976,8 @@
       "url_final": "https://www.lostiempos.com/deportes/futbol",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-11-27T16:33:34-04:00",
-      "duracion_ms": 1035,
+      "actualizado_en": "2026-11-28T15:26:53-04:00",
+      "duracion_ms": 555,
       "titulo_pagina": "Fútbol | Los Tiempos",
       "cantidad_tablas": 4,
       "cantidad_noticias": 1,
@@ -58961,24 +58989,24 @@
           "columnas": [],
           "filas": [
             [
-              "1 Autotransporte declara \"paro indefinido\" desde el lunes contra el alza del diésel Ver más",
-              "2 Elecciones en España: migración, vivienda y un país partido en dos Ver más"
+              "1 Perú ofrece salida portuaria a Bolivia Ver más",
+              "2 Viva Wow Plus Ver más"
             ],
             [
-              "3 Avances en sostenibilidad: impulsan la transformación de procesos productivos en simposio internacional Ver más",
-              "4 Tras recibir las críticas de Samuel, exministro Espinoza lo reta a un debate sobre la política económica de su gestión Ver más"
+              "3 Paz propone al Perú corredores Amazónico y Andino Ver más",
+              "4 Policía gasifica la marcha de la COD y maestros en Cochabamba Ver más"
             ],
             [
-              "5 Un cívico y una diputada revelan que son amedrentados por hacer denuncias Ver más",
-              "6 La Policía secuestra dinamita, fulminantes y dinero a usarse en marcha de la COB y pide \"no incitar a la violencia\" Ver más"
+              "5 Obispos de Bolivia se reúnen con León XIV Ver más",
+              "6 Fiscal de La Paz niega favoritismo en el caso de presunto cuoteo Ver más"
             ],
             [
-              "7 Cochabamba suma 18 feminicidios en 2026 tras el asesinato de Pamela Padilla en la zona sur Ver más",
-              "8 COB, maestros, mineros y campesinos ratifican marcha; el Gobierno advierte Ver más"
+              "7 Aprehenden a exdirector de la Felcn por presuntos vínculos con Marset y Mariaca Ver más",
+              "8 Casi la mitad de los vuelos de BoA están demorados Ver más"
             ],
             [
-              "9 Crece el escándalo: 26 legisladores están involucrados en presuntos pedidos de cargos Ver más",
-              "10 Derrumbes dejan sin agua por tuberías a gran parte de Sucre Ver más"
+              "9 Daroca estima que el diésel tendrá otro precio el lunes Ver más",
+              "10 Argollo dice que la COB tiene propuestas para educación y minería Ver más"
             ]
           ]
         },
@@ -58988,11 +59016,11 @@
           "columnas": [],
           "filas": [
             [
-              "27/11/2026 País Crece el escándalo: 26 legisladores están involucrados en presuntos pedidos de cargos Luego del escándalo por los audios atribuidos a los diputados Claudia Bilbao y Alejandro Medinaceli, en los que piden cargos a la Agencia de Infraestructura y... vista",
-              "27/11/2026 Cochabamba Policía gasifica a maestros que protestaban en la DDE; hay cuatro detenidos La Policía gasificó este viernes a los maestros que protestaban en la puerta de la Dirección Departamental de Educación (DDE) en contra de la descentralización... vista",
+              "28/11/2026 Seguridad Envían a Chonchoro a feminicida de Pamela y piden investigar a juez que lo liberó de El Abra Nuevas revelaciones sobre el feminicidio de Pamela Paola Padilla Uriona, de 38 años, ocurrido la mañana del jueves 26 de noviembre en la zona de La Tamborada... vista",
+              "28/11/2026 Seguridad Dictan detención preventiva para dos brasileños por el crimen de Jason Chagas en Cochabamba Un juez cautelar determinó la detención preventiva por un lapso de cinco meses para dos ciudadanos de nacionalidad brasileña acusados de participar en el... vista",
               "",
-              "27/11/2026 Economía Univida pone a la venta el SOAT 2027, estos son los precios de la roseta Luego de presentar su plan comercial y cumplir todas las exigencias técnicas y operativas requeridas por la Autoridad de Fiscalización y Control de Pensiones y... vista",
-              "27/11/2026 Economía Bolivia exportó 458.000 toneladas de quinua y acumuló $us 1.411 millones entre 2010 y 2025 Durante el período 2010-2025, las exportaciones bolivianas de quinua acumularon $us 1.411 millones por la venta de 458.000 toneladas, siendo Estados Unidos el... vista"
+              "27/11/2026 Economía Daroca estima que el diésel tendrá otro precio el lunes El presidente de YPFB explicó en Santa Cruz que el precio de ese combustible se fija cada semana en función de las variaciones del mercado internacional. vista",
+              "27/11/2026 País Argollo dice que la COB tiene propuestas para educación y minería El líder de la central sindical nacional asegura que su movilización no es para “oponerse por oponerse”. La Policía arrestó a seis manifestantes: cuatro en... vista"
             ]
           ]
         },
@@ -59005,7 +59033,7 @@
               "La tenencia ilegal de fauna silvestre vuelve a dejar sus huellas en el país. Cinco animales, entre ellos dos monos, un... Ver más 27/11/2026 Medio Ambiente La tenencia ilegal vuelve a golpear a la fauna silvestre: cinco ejemplares rescatados llegan a Senda Verde",
               "Un recinto de 10.000 metros cuadrados, con espacios para nadar, cazar y recuperar los instintos de supervivencia, forma... Ver más 24/11/2026 Medio Ambiente Inti Wara Yassi busca apoyo para devolver a más jaguares a los bosques",
               "",
-              "La naturaleza aún guarda sorpresas. En plena selva amazónica, dos especies de monos aulladores han permanecido ocultas... Ver más 20/11/2026 Medio Ambiente Hallan en el Amazonas a 2 monos aulladores nuevos para la ciencia",
+              "",
               ""
             ]
           ]
@@ -59028,9 +59056,9 @@
       "secciones": [],
       "noticias": [
         {
-          "id": "d37cc2affed36294",
-          "titulo": "Elecciones en España: migración, vivienda y un país partido en dos",
-          "url": "https://www.lostiempos.com/actualidad/mundo/20261127/elecciones-espana-migracion-vivienda-pais-partido-dos",
+          "id": "02dca0412aead87d",
+          "titulo": "Argollo dice que la COB tiene propuestas para educación y minería",
+          "url": "https://www.lostiempos.com/actualidad/pais/20261127/argollo-dice-que-cob-tiene-propuestas-educacion-mineria",
           "fecha": null,
           "resumen": null
         }
@@ -59048,8 +59076,8 @@
       "url_final": "https://www.opinion.com.bo/tags/futbol-boliviano/",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-11-27T16:33:36-04:00",
-      "duracion_ms": 710,
+      "actualizado_en": "2026-11-28T15:26:55-04:00",
+      "duracion_ms": 840,
       "titulo_pagina": "Fútbol boliviano | Últimas noticias Opinión Bolivia",
       "cantidad_tablas": 0,
       "cantidad_noticias": 17,
@@ -59190,8 +59218,8 @@
       "url_final": "https://correodelsur.com/deporte/",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-11-27T16:33:38-04:00",
-      "duracion_ms": 412,
+      "actualizado_en": "2026-11-28T15:26:56-04:00",
+      "duracion_ms": 169,
       "titulo_pagina": "Deporte | Diario Correo del Sur",
       "cantidad_tablas": 0,
       "cantidad_noticias": 0,
@@ -59212,16 +59240,16 @@
       "url_final": "https://larazon.bo/Marcas/",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-11-27T16:33:45-04:00",
-      "duracion_ms": 5997,
+      "actualizado_en": "2026-11-28T15:27:02-04:00",
+      "duracion_ms": 5047,
       "titulo_pagina": "Marcas",
       "cantidad_tablas": 2,
-      "cantidad_noticias": 16,
+      "cantidad_noticias": 20,
       "cantidad_equipos": 0,
       "tablas": [
         {
           "indice": 1,
-          "nombre": "Estudiantes destrona a Flamengo y jugará la final ante Palmeiras",
+          "nombre": "Cali, Libertad y Olimpia a cuartos de la Libertadores femenina",
           "columnas": [
             "columna_1"
           ],
@@ -59245,10 +59273,10 @@
               "columna_1": "noviembre 28, 2026 3:00 pm N/D GV San José vs Real Potosí"
             },
             {
-              "columna_1": "noviembre 27, 2026 7:00 pm N/D Independiente vs CDT Real Oruro"
+              "columna_1": "noviembre 27, 2026 4 - 1 N/D Independiente vs CDT Real Oruro"
             },
             {
-              "columna_1": "noviembre 27, 2026 3:00 pm N/D A. B. B. vs Real Tomayapo"
+              "columna_1": "noviembre 27, 2026 1 - 0 N/D A. B. B. vs Real Tomayapo"
             },
             {
               "columna_1": "noviembre 23, 2026 3 - 0 N/D FC Universitario vs GV San José"
@@ -59747,16 +59775,16 @@
             },
             {
               "Pos": "9",
-              "Equipo": "CDT Real Oruro",
-              "PJ": "26",
+              "Equipo": "Independiente",
+              "PJ": "27",
               "PG": "9",
-              "Pts": "31"
+              "Pts": "34"
             },
             {
               "Pos": "10",
-              "Equipo": "Independiente",
-              "PJ": "26",
-              "PG": "8",
+              "Equipo": "CDT Real Oruro",
+              "PJ": "27",
+              "PG": "9",
               "Pts": "31"
             },
             {
@@ -59782,17 +59810,17 @@
             },
             {
               "Pos": "14",
-              "Equipo": "Real Tomayapo",
-              "PJ": "26",
-              "PG": "6",
+              "Equipo": "A. B. B.",
+              "PJ": "27",
+              "PG": "7",
               "Pts": "23"
             },
             {
               "Pos": "15",
-              "Equipo": "A. B. B.",
-              "PJ": "26",
+              "Equipo": "Real Tomayapo",
+              "PJ": "27",
               "PG": "6",
-              "Pts": "20"
+              "Pts": "23"
             },
             {
               "Pos": "16",
@@ -59810,15 +59838,108 @@
           "contenido": "noviembre 26, 2026 15:12"
         },
         {
+          "titulo": "Triverio lidera a los goleadores en el fútbol boliviano",
+          "contenido": "noviembre 28, 2026 07:06"
+        },
+        {
+          "titulo": "Tabla de posiciones: ABB sale del penúltimo puesto",
+          "contenido": "noviembre 28, 2026 06:57"
+        },
+        {
+          "titulo": "Triverio lidera a los goleadores en el fútbol boliviano",
+          "contenido": "noviembre 28, 2026 07:06"
+        },
+        {
+          "titulo": "Tabla de posiciones: ABB sale del penúltimo puesto",
+          "contenido": "noviembre 28, 2026 06:57"
+        },
+        {
           "titulo": "EMBOL presenta su segundo Reporte de Sostenibilidad con estándares internacionales y resultados de impacto para Bolivia",
           "contenido": "noviembre 26, 2026 15:12"
         },
         {
-          "titulo": "Programa de la quinta jornada de la Champions y clasificación",
-          "contenido": "noviembre 24, 2026 09:03"
+          "titulo": "Triverio lidera a los goleadores en el fútbol boliviano",
+          "contenido": "noviembre 28, 2026 07:06"
+        },
+        {
+          "titulo": "Tabla de posiciones: ABB sale del penúltimo puesto",
+          "contenido": "noviembre 28, 2026 06:57"
+        },
+        {
+          "titulo": "Triverio lidera a los goleadores en el fútbol boliviano",
+          "contenido": "noviembre 28, 2026 07:06"
+        },
+        {
+          "titulo": "Tabla de posiciones: ABB sale del penúltimo puesto",
+          "contenido": "noviembre 28, 2026 06:57"
+        },
+        {
+          "titulo": "Triverio lidera a los goleadores en el fútbol boliviano",
+          "contenido": "noviembre 28, 2026 07:06"
+        },
+        {
+          "titulo": "Tabla de posiciones: ABB sale del penúltimo puesto",
+          "contenido": "noviembre 28, 2026 06:57"
+        },
+        {
+          "titulo": "Triverio lidera a los goleadores en el fútbol boliviano",
+          "contenido": "noviembre 28, 2026 07:06"
+        },
+        {
+          "titulo": "Tabla de posiciones: ABB sale del penúltimo puesto",
+          "contenido": "noviembre 28, 2026 06:57"
         }
       ],
       "noticias": [
+        {
+          "id": "67ed6b7d0065b006",
+          "titulo": "Palmeiras-Estudiantes, una vieja historia en la Libertadores",
+          "url": "https://larazon.bo/marcas/2026/11/28/palmeiras-estudiantes-una-vieja-historia-en-la-libertadores/",
+          "fecha": "noviembre 28, 2026 07:26",
+          "resumen": null
+        },
+        {
+          "id": "ba544318fe1fc9ff",
+          "titulo": "Triverio lidera a los goleadores en el fútbol boliviano",
+          "url": "https://larazon.bo/marcas/2026/11/28/triverio-lidera-a-los-goleadores-en-el-futbol-boliviano/",
+          "fecha": "noviembre 28, 2026 07:06",
+          "resumen": null
+        },
+        {
+          "id": "d4cbdbb471c5cb48",
+          "titulo": "Tabla de posiciones: ABB sale del penúltimo puesto",
+          "url": "https://larazon.bo/marcas/2026/11/28/tabla-de-posiciones-abb-sale-del-penultimo-puesto/",
+          "fecha": "noviembre 28, 2026 06:57",
+          "resumen": null
+        },
+        {
+          "id": "27b80c5398b4e3e3",
+          "titulo": "Síntesis: ABB 1-0 Real Tomayapo",
+          "url": "https://larazon.bo/marcas/2026/11/28/sintesis-abb-1-0-real-tomayapo/",
+          "fecha": "noviembre 28, 2026 06:48",
+          "resumen": null
+        },
+        {
+          "id": "d42ad6d76c0efbe2",
+          "titulo": "ABB gana, respira y aún pelea por zafar del indirecto",
+          "url": "https://larazon.bo/marcas/2026/11/28/abb-gana-respira-y-aun-pelea-por-zafar-del-indirecto/",
+          "fecha": "noviembre 28, 2026 06:41",
+          "resumen": null
+        },
+        {
+          "id": "1752f1c732a3e0d3",
+          "titulo": "Síntesis: Independiente 4-1 CDT Real Oruro",
+          "url": "https://larazon.bo/marcas/2026/11/28/sintesis-independiente-4-1-cdt-real-oruro/",
+          "fecha": "noviembre 28, 2026 06:27",
+          "resumen": null
+        },
+        {
+          "id": "be850e0b46de6e46",
+          "titulo": "Independiente sueña con un premio tras goleada en casa",
+          "url": "https://larazon.bo/marcas/2026/11/28/independiente-suena-con-un-premio-tras-goleada-en-casa/",
+          "fecha": "noviembre 28, 2026 06:17",
+          "resumen": null
+        },
         {
           "id": "8f604f7d6ab4619e",
           "titulo": "De Carrillo a Gómez, las figuras de la final de la Libertadores",
@@ -59845,34 +59966,6 @@
           "titulo": "Always Ready se corona campeón de la Copa Bolivia",
           "url": "https://larazon.bo/marcas/2026/11/25/always-ready-se-corona-campeon-de-la-copa-bolivia/",
           "fecha": "noviembre 25, 2026 21:07",
-          "resumen": null
-        },
-        {
-          "id": "e202ce0bdf5a0c5e",
-          "titulo": "FC Universitario gana 3-0 a GV San José, que se hunde más",
-          "url": "https://larazon.bo/marcas/2026/11/23/fc-universitario-gana-3-0-a-gv-san-jose-que-se-hunde-mas/",
-          "fecha": "noviembre 23, 2026 19:46",
-          "resumen": null
-        },
-        {
-          "id": "7a98c44a91d3f8b5",
-          "titulo": "Always alcanza a Bolívar y van por el título codo a codo",
-          "url": "https://larazon.bo/lr-article/2026/11/22/always-alcanza-a-bolivar-y-van-por-el-titulo-codo-a-codo/",
-          "fecha": "noviembre 22, 2026 21:19",
-          "resumen": null
-        },
-        {
-          "id": "0b7e13d28cb0c7d3",
-          "titulo": "The Strongest golea 4-0 a Blooming; liquida al rival en 25 minutos",
-          "url": "https://larazon.bo/marcas/2026/11/22/the-strongest-golea-4-0-a-blooming-liquida-al-rival-en-25-minutos/",
-          "fecha": "noviembre 22, 2026 19:04",
-          "resumen": null
-        },
-        {
-          "id": "8766a0b91e1c8d38",
-          "titulo": "Bolívar cae 1-0 en Potosí ante Real y Always se frota las manos",
-          "url": "https://larazon.bo/marcas/2026/11/22/bolivar-cae-1-0-en-potosi-ante-real-y-always-se-frota-las-manos/",
-          "fecha": "noviembre 22, 2026 17:08",
           "resumen": null
         },
         {
@@ -59930,6 +60023,13 @@
           "url": "https://larazon.bo/marcas/2026/10/23/cali-libertad-y-olimpia-a-cuartos-de-la-libertadores-femenina/",
           "fecha": "octubre 23, 2026 08:21",
           "resumen": null
+        },
+        {
+          "id": "58f30766839aa4ba",
+          "titulo": "Palmeiras pierde antes de la final de la Libertadores ante Chapecoense",
+          "url": "https://larazon.bo/marcas/2026/11/25/palmeiras-pierde-antes-de-la-final-de-la-libertadores-ante-chapecoense/",
+          "fecha": "noviembre 25, 2026 01:00",
+          "resumen": null
         }
       ],
       "datos_estructurados": null,
@@ -59945,8 +60045,8 @@
       "url_final": "https://erbol.com.bo/deporte",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-11-27T16:33:47-04:00",
-      "duracion_ms": 927,
+      "actualizado_en": "2026-11-28T15:27:04-04:00",
+      "duracion_ms": 935,
       "titulo_pagina": "Deporte | Erbol",
       "cantidad_tablas": 1,
       "cantidad_noticias": 0,
@@ -59964,25 +60064,25 @@
               "AISEM denunció a Daniela Quiroga con testimonios que la vinculan con cobros a funcionarios"
             ],
             [
-              "COB instruye marcha desde El Alto hasta La Paz para este viernes y expresa seis motivos de rechazo"
-            ],
-            [
-              "TSE entregará credencial a Ana Limachi tras verificar la validez de su certificado de idiomas"
-            ],
-            [
               "Choferes deciden paro nacional indefinido desde el lunes y exigen abrogación del decreto sobre el diésel"
-            ],
-            [
-              "Caso cuoteo: Fiscalía devuelve denuncia y emplaza a presentar pericia de los audios antes de admitir el caso"
             ],
             [
               "Samuel responde a Espinoza y le dice que primero debata con familias sin empleo y en la pobreza"
             ],
             [
+              "Caso cuoteo: Fiscalía devuelve denuncia y emplaza a presentar pericia de los audios antes de admitir el caso"
+            ],
+            [
               "Cámara de Transporte de Oruro convoca a paro indefinido desde el lunes por ocho demandas"
             ],
             [
-              "Gobierno denuncia la compra de crudo que no cumpliría estándar de calidad y acusa a expresidente de YPFB"
+              "Fiscal ordena aprehensión del exministro Zavaleta tras no asistir a declarar por caso radares"
+            ],
+            [
+              "Experto explica el precio alto del diésel en Bolivia: no producimos, refinamos casi nada y traemos en cisternas"
+            ],
+            [
+              "Nueva Ley de Hidrocarburos plantearía que el Estado perciba entre 50% y 60% de la renta del sector"
             ]
           ]
         }
@@ -60002,11 +60102,11 @@
       "url_final": "https://elpais.bo/sections/view-deporte",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-11-27T16:33:49-04:00",
-      "duracion_ms": 769,
+      "actualizado_en": "2026-11-28T15:27:06-04:00",
+      "duracion_ms": 477,
       "titulo_pagina": "Campeón",
       "cantidad_tablas": 0,
-      "cantidad_noticias": 3,
+      "cantidad_noticias": 2,
       "cantidad_equipos": 0,
       "tablas": [],
       "secciones": [],
@@ -60022,13 +60122,6 @@
           "id": "96cb98eb695c5c5f",
           "titulo": "Inicia en Tarija clínica de fútbol formativo con Anselmi y Escobar como expositores",
           "url": "https://elpais.bo/deportes/20261125_inicia-en-tarija-clinica-de-futbol-formativo-con-anselmi-y-escobar-como-expositores.html",
-          "fecha": null,
-          "resumen": null
-        },
-        {
-          "id": "096f29dc6420987c",
-          "titulo": "Copa: Real Potosí busca la heroica ante Always Ready",
-          "url": "https://elpais.bo/deportes/20261125_copa-real-potosi-busca-la-heroica-ante-always-ready.html",
           "fecha": null,
           "resumen": null
         }
