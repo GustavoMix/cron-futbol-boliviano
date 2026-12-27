@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generado_en": "2026-12-26T13:13:55-04:00",
+  "generado_en": "2026-12-27T13:42:21-04:00",
   "zona_horaria": "America/La_Paz",
   "resumen": {
     "fuentes_configuradas": 20,
@@ -8,7 +8,7 @@
     "fuentes_parciales": 0,
     "fuentes_con_error": 1,
     "tablas_extraidas": 18,
-    "noticias_extraidas": 173,
+    "noticias_extraidas": 172,
     "equipos_estructurados": 16
   },
   "fuentes": [
@@ -21,8 +21,8 @@
       "url_final": "https://fbf.com.bo/torneos/division-profesional/",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-12-26T13:13:16-04:00",
-      "duracion_ms": 423,
+      "actualizado_en": "2026-12-27T13:41:43-04:00",
+      "duracion_ms": 551,
       "titulo_pagina": "División Profesional - FBF",
       "cantidad_tablas": 2,
       "cantidad_noticias": 5,
@@ -310,8 +310,8 @@
       "url_final": "https://fbf.com.bo/torneos/copa-simon-bolivar/",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-12-26T13:13:18-04:00",
-      "duracion_ms": 168,
+      "actualizado_en": "2026-12-27T13:41:45-04:00",
+      "duracion_ms": 222,
       "titulo_pagina": "Copa Simón Bolívar - FBF",
       "cantidad_tablas": 0,
       "cantidad_noticias": 6,
@@ -375,8 +375,8 @@
       "url_final": "https://fbf.com.bo/torneos/lig-nacional-sub-19/",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-12-26T13:13:19-04:00",
-      "duracion_ms": 190,
+      "actualizado_en": "2026-12-27T13:41:46-04:00",
+      "duracion_ms": 276,
       "titulo_pagina": "Lig. Nacional Sub-19 - FBF",
       "cantidad_tablas": 5,
       "cantidad_noticias": 6,
@@ -836,8 +836,8 @@
       "url_final": "https://fbf.com.bo/torneos/lig-nacional-sub-16/",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-12-26T13:13:20-04:00",
-      "duracion_ms": 190,
+      "actualizado_en": "2026-12-27T13:41:48-04:00",
+      "duracion_ms": 253,
       "titulo_pagina": "Lig. Nacional Sub-16 - FBF",
       "cantidad_tablas": 5,
       "cantidad_noticias": 6,
@@ -1205,8 +1205,8 @@
       "url_final": "https://fbf.com.bo/noticias/",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-12-26T13:13:22-04:00",
-      "duracion_ms": 167,
+      "actualizado_en": "2026-12-27T13:41:49-04:00",
+      "duracion_ms": 224,
       "titulo_pagina": "Noticias - FBF",
       "cantidad_tablas": 0,
       "cantidad_noticias": 2,
@@ -1247,8 +1247,8 @@
       "url_final": "https://fbf.com.bo/selecciones/absoluta/",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-12-26T13:13:23-04:00",
-      "duracion_ms": 159,
+      "actualizado_en": "2026-12-27T13:41:51-04:00",
+      "duracion_ms": 233,
       "titulo_pagina": "Absoluta - FBF",
       "cantidad_tablas": 0,
       "cantidad_noticias": 6,
@@ -1312,8 +1312,8 @@
       "url_final": "https://fbf.com.bo/selecciones/bolivia-femenina/",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-12-26T13:13:24-04:00",
-      "duracion_ms": 167,
+      "actualizado_en": "2026-12-27T13:41:52-04:00",
+      "duracion_ms": 217,
       "titulo_pagina": "Bolivia Femenina - FBF",
       "cantidad_tablas": 0,
       "cantidad_noticias": 6,
@@ -1377,8 +1377,8 @@
       "url_final": "https://fbf.com.bo/?s=futbol+playa",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-12-26T13:13:26-04:00",
-      "duracion_ms": 693,
+      "actualizado_en": "2026-12-27T13:41:54-04:00",
+      "duracion_ms": 717,
       "titulo_pagina": "Has buscado futbol playa - FBF",
       "cantidad_tablas": 0,
       "cantidad_noticias": 12,
@@ -1484,8 +1484,8 @@
       "url_final": "https://www.bolivar.com.bo/Noticias",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-12-26T13:13:29-04:00",
-      "duracion_ms": 1439,
+      "actualizado_en": "2026-12-27T13:41:56-04:00",
+      "duracion_ms": 817,
       "titulo_pagina": "Noticias | Club Bolivar de Bolivia",
       "cantidad_tablas": 0,
       "cantidad_noticias": 30,
@@ -1647,70 +1647,70 @@
           "titulo": "Bolívar vivió “5 minutos de terror” entre Tarija y el Valle",
           "url": "https://www.bolivar.com.bo/Noticias/2022-07-12/bolivar-vivio-5-minutos-de-terror-entre-tarija-y-el-valle",
           "fecha": null,
-          "resumen": "20245 veces leida"
+          "resumen": "20252 veces leida"
         },
         {
           "id": "9b93ff7e0cbb0aad",
           "titulo": "Comienza a derribarse el estadio de Bolívar",
           "url": "https://www.bolivar.com.bo/Noticias/2022-07-03/comienza-a-derribarse-el-estadio-de-bolivar",
           "fecha": null,
-          "resumen": "15069 veces leida"
+          "resumen": "15078 veces leida"
         },
         {
           "id": "240be845353bb24c",
           "titulo": "VESTUARIO A LOS GRITOS",
           "url": "https://www.bolivar.com.bo/Noticias/2023-05-01/vestuario-a-los-gritos",
           "fecha": null,
-          "resumen": "11908 veces leida"
+          "resumen": "11912 veces leida"
         },
         {
           "id": "007b6ff88ffbb603",
           "titulo": "Las declaraciones de Vaca incomodan en la Academia",
           "url": "https://www.bolivar.com.bo/Noticias/2022-08-19/las-declaraciones-de-vaca-incomodan-en-la-academia",
           "fecha": null,
-          "resumen": "11674 veces leida"
+          "resumen": "11678 veces leida"
         },
         {
           "id": "ef5c0c2cbff85bcb",
           "titulo": "Un City en Bolivia: Bolívar se transforma tras acuerdo con grupo multimillonario y pretende derribar gigantes",
           "url": "https://www.bolivar.com.bo/Noticias/2023-04-07/un-city-en-bolivia-bolivar-se-transforma-tras-acuerdo-con-grupo-multimillonario-y-pretende-derribar-gigantes",
           "fecha": null,
-          "resumen": "11320 veces leida"
+          "resumen": "11328 veces leida"
         },
         {
           "id": "2df421c8bef4acf9",
           "titulo": "La guía de la Copa Libertadores 2023: equipos, calendario, formato, grupos, TV y todo sobre el torneo",
           "url": "https://www.bolivar.com.bo/Noticias/2022-12-27/la-guia-de-la-copa-libertadores-2023-equipos-calendario-formato-grupos-tv-y-todo-sobre-el-torneo",
           "fecha": null,
-          "resumen": "9613 veces leida"
+          "resumen": "9619 veces leida"
         },
         {
           "id": "de790cdb669f57c1",
           "titulo": "Bolívar será el más perjudicado",
           "url": "https://www.bolivar.com.bo/Noticias/2022-09-20/bolivar-sera-el-mas-perjudicado",
           "fecha": null,
-          "resumen": "9002 veces leida"
+          "resumen": "9008 veces leida"
         },
         {
           "id": "f5411abfde454dcd",
           "titulo": "Exfiguras de Oriente: “Eliminamos y goleamos a Bolívar con gol diferencia”",
           "url": "https://www.bolivar.com.bo/Noticias/2022-05-25/exfiguras-de-oriente-eliminamos-y-goleamos-a-bolivar-con-gol-diferencia",
           "fecha": null,
-          "resumen": "8956 veces leida"
+          "resumen": "8962 veces leida"
         },
         {
           "id": "636ef78cf3fab775",
           "titulo": "Al Ahly llama a Bolívar y hay temor que castiguen a Sávio",
           "url": "https://www.bolivar.com.bo/Noticias/2022-10-14/al-ahly-llama-a-bolivar-y-hay-temor-que-castiguen-a-savio",
           "fecha": null,
-          "resumen": "8860 veces leida"
+          "resumen": "8865 veces leida"
         },
         {
           "id": "bee83c3b0201a707",
           "titulo": "Sol de América recibirá el 50% si transfieren a Da Costa",
           "url": "https://www.bolivar.com.bo/Noticias/2022-06-24/sol-de-america-recibira-el-50-si-transfieren-a-da-costa",
           "fecha": null,
-          "resumen": "8814 veces leida"
+          "resumen": "8819 veces leida"
         }
       ],
       "datos_estructurados": null,
@@ -1726,15 +1726,29 @@
       "url_final": "https://alwaysready.bo/noticias/",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-12-26T13:13:31-04:00",
-      "duracion_ms": 535,
+      "actualizado_en": "2026-12-27T13:41:58-04:00",
+      "duracion_ms": 627,
       "titulo_pagina": "Club Always Ready » Noticias",
       "cantidad_tablas": 0,
-      "cantidad_noticias": 3,
+      "cantidad_noticias": 5,
       "cantidad_equipos": 0,
       "tablas": [],
       "secciones": [],
       "noticias": [
+        {
+          "id": "26ab6af0f8fc4849",
+          "titulo": "Alex Cáceres se suma al Gigante",
+          "url": "https://alwaysready.bo/alex-caceres-se-suma-al-gigante/",
+          "fecha": "26 Dic 2026",
+          "resumen": null
+        },
+        {
+          "id": "801843c5b3057c5b",
+          "titulo": "¡Feliz cumpleaños, presidente!",
+          "url": "https://alwaysready.bo/feliz-cumpleanos-presidente/",
+          "fecha": "24 Dic 2026",
+          "resumen": null
+        },
         {
           "id": "6a95c3dc26c810e4",
           "titulo": "¡Always Ready es bicampeón del fútbol boliviano!",
@@ -1770,55 +1784,34 @@
       "url_final": "https://futbol.unitel.bo/",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-12-26T13:13:32-04:00",
-      "duracion_ms": 311,
+      "actualizado_en": "2026-12-27T13:41:59-04:00",
+      "duracion_ms": 321,
       "titulo_pagina": "A Todo Deporte - El punto de encuentro de todos los fanÃ¡ticos",
       "cantidad_tablas": 0,
-      "cantidad_noticias": 6,
+      "cantidad_noticias": 3,
       "cantidad_equipos": 0,
       "tablas": [],
       "secciones": [],
       "noticias": [
         {
-          "id": "7f3f0a43ce109b0e",
-          "titulo": "Supercopa 2027: El torneo que repartirÃ¡ un jugoso premio al campeÃ³n del fÃºtbol boliviano",
-          "url": "https://futbol.unitel.bo/division-profesional/supercopa-2027-el-torneo-que-repartira-un-jugoso-premio-al-campeon-del-futbol-boliviano-MB25716648",
-          "fecha": "24/12/2026 17:50",
+          "id": "87597fbb012d66ae",
+          "titulo": "Nahuel Acosta regresa al fÃºtbol boliviano como nuevo refuerzo de Aurora",
+          "url": "https://futbol.unitel.bo/division-profesional/nahuel-acosta-regresa-al-futbol-boliviano-como-nuevo-refuerzo-de-aurora-CF25751276",
+          "fecha": "Hace 1 minuto",
           "resumen": null
         },
         {
-          "id": "89201bf585bfbc2b",
-          "titulo": "Wilstermann cierra el caso de âPochiâ ChÃ¡vez y ya puede habilitar refuerzos para 2027",
-          "url": "https://futbol.unitel.bo/futbol/wilstermann-cierra-el-caso-de-pochi-chavez-y-ya-puede-habilitar-refuerzos-para-2027-AC25721427",
-          "fecha": "24/12/2026 16:14",
+          "id": "9797aa2fa537f45e",
+          "titulo": "Entre aplausos y cariÃ±o: Miguelito Terceros recibe el apoyo de Cotoca en partido benÃ©fico",
+          "url": "https://futbol.unitel.bo/sucesos/entre-aplausos-y-carino-miguelito-terceros-recibe-el-apoyo-de-cotoca-en-partido-benefico-HE25743499",
+          "fecha": "26/12/2026 19:24",
           "resumen": null
         },
         {
-          "id": "cc3136f5fea86402",
-          "titulo": "Â¿Se va de Always Ready? JesÃºs Maraude confirma propuestas de EEUU y Brasil",
-          "url": "https://futbol.unitel.bo/division-profesional/se-va-de-always-ready-jesus-maraude-confirma-propuestas-de-eeuu-y-brasil-PB25715794",
-          "fecha": "24/12/2026 09:03",
-          "resumen": null
-        },
-        {
-          "id": "a0c9211929e1a854",
-          "titulo": "Real Oruro confÃ­a en Julio CÃ©sar Baldivieso para mejorar su campaÃ±a en 2027",
-          "url": "https://futbol.unitel.bo/division-profesional/real-oruro-confia-en-julio-cesar-baldivieso-para-mejorar-su-campana-en-2027-DB25717554",
-          "fecha": "24/12/2026 11:45",
-          "resumen": null
-        },
-        {
-          "id": "5e1ac542a344d4a4",
-          "titulo": "La calle de Las Brujas, la imagen elegida por Liverpool para su partido con Tottenham",
-          "url": "https://futbol.unitel.bo/sucesos/la-calle-de-las-brujas-la-imagen-elegida-por-liverpool-para-su-partido-con-tottenham-FD25621411",
-          "fecha": "19/12/2026 14:32",
-          "resumen": null
-        },
-        {
-          "id": "219c72f8680ca272",
-          "titulo": "FederaciÃ³n propone tres torneos para la temporada 2027 en el fÃºtbol boliviano",
-          "url": "https://futbol.unitel.bo/division-profesional/federacion-propone-tres-torneos-para-la-temporada-2027-en-el-futbol-boliviano-BB25710450",
-          "fecha": "23/12/2026 22:05",
+          "id": "41a8b49296693d16",
+          "titulo": "Always Ready oficializa a Alex CÃ¡ceres como su tercer fichaje para 2027",
+          "url": "https://futbol.unitel.bo/division-profesional/always-ready-oficializa-a-alex-caceres-como-su-tercer-fichaje-para-2027-EE25740859",
+          "fecha": "26/12/2026 14:56",
           "resumen": null
         }
       ],
@@ -1835,21 +1828,28 @@
       "url_final": "https://diez.bo/",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-12-26T13:13:34-04:00",
-      "duracion_ms": 502,
+      "actualizado_en": "2026-12-27T13:42:01-04:00",
+      "duracion_ms": 230,
       "titulo_pagina": "DIEZ | Noticias deportivas de Bolivia y el mundo",
       "cantidad_tablas": 0,
-      "cantidad_noticias": 21,
+      "cantidad_noticias": 19,
       "cantidad_equipos": 0,
       "tablas": [],
       "secciones": [],
       "noticias": [
         {
+          "id": "a736466c2193de5e",
+          "titulo": "La Verde comenzará este lunes su preparación para el Sudamericano Sub-20",
+          "url": "https://diez.bo/futbol/la-verde-comenzara-este-lunes-su-preparacion-para-el-sudamericano-sub-20_1798304765",
+          "fecha": null,
+          "resumen": "La Verde comenzará sus trabajos este lunes 28 de diciembre en Santa Cruz, con una preselección de 33 futbolistas. Gabriel Ramírez, asistente técnico de Óscar Villegas, confirmó a DIEZ que está todo definido para el arranque de la preparación."
+        },
+        {
           "id": "64f3f3d4456f660d",
           "titulo": "Díaz llegará a Santa Cruz el 1 de enero para tomar las riendas de Blooming",
           "url": "https://diez.bo/futbol/diaz-llegara-a-santa-cruz-el-1-de-enero-para-tomar-las-riendas-de-blooming_1798292079",
           "fecha": null,
-          "resumen": "El entrenador argentino arribará a Bolivia para ponerse al frente de Blooming y comenzar a trabajar en la planificación de la temporada 2027. Mientras tanto, mantiene reuniones virtuales diarias con la dirigencia para definir los refuerzos y la conformación del plantel."
+          "resumen": null
         },
         {
           "id": "cb71483e4d79c319",
@@ -1859,11 +1859,32 @@
           "resumen": null
         },
         {
+          "id": "a5be4487bb787979",
+          "titulo": "Nacional Potosí apuesta por la continuidad de seis jugadores",
+          "url": "https://diez.bo/futbol/nacional-potosi-apuesta-por-la-continuidad-de-seis-jugadores_1798378215",
+          "fecha": null,
+          "resumen": null
+        },
+        {
+          "id": "ee1c759338a54d23",
+          "titulo": "Un regreso soñado: Joao Pedro marca tres goles y devuelve al Chelsea a la pelea europea",
+          "url": "https://diez.bo/futbol/un-regreso-sonado-joao-pedro-marca-tres-goles-y-devuelve-al-chelsea-a-la-pelea-europea_1798389358",
+          "fecha": null,
+          "resumen": null
+        },
+        {
+          "id": "53ad84aab0afb0f3",
+          "titulo": "El fútbol sudamericano elige a su mejor entrenador de 2026: cuatro candidatos sobresalen",
+          "url": "https://diez.bo/futbol/el-futbol-sudamericano-elige-a-su-mejor-entrenador-de-2026-cuatro-candidatos-sobresalen_1798379688",
+          "fecha": null,
+          "resumen": null
+        },
+        {
           "id": "938ed20870aa0a19",
           "titulo": "El fútbol boliviano apunta a castigar los atrasos salariales desde 2027",
           "url": "https://diez.bo/futbol/el-futbol-boliviano-apunta-a-castigar-los-atrasos-salariales-desde-2027_1798293695",
           "fecha": null,
-          "resumen": null
+          "resumen": "Los 16 equipos de la División Profesional podrían estar sujetos a un nuevo mecanismo de fiscalización económica. La propuesta contempla sanciones progresivas para las instituciones que incumplan con el pago de salarios, desde llamados de atención hasta la pérdida de puntos y la prohibición de inscribir futbolistas."
         },
         {
           "id": "430fcd26d69115ca",
@@ -1880,13 +1901,6 @@
           "resumen": null
         },
         {
-          "id": "a6a99dc325b013b8",
-          "titulo": "El fútbol recupera el 'boxing day'",
-          "url": "https://diez.bo/futbol/el-futbol-recupera-el-boxing-day_1798204132",
-          "fecha": null,
-          "resumen": null
-        },
-        {
           "id": "218a938bf99cad5c",
           "titulo": "Una supercopa por el premio de 1.000.000 de dólares de la Conmebol",
           "url": "https://diez.bo/futbol/una-supercopa-por-el-premio-de-1-000-000-de-dolares-de-la-conmebol_1798116778",
@@ -1898,19 +1912,19 @@
           "titulo": "Blooming apunta a iniciar su pretemporada antes del 10 de enero",
           "url": "https://diez.bo/futbol/blooming-apunta-a-iniciar-su-pretemporada-antes-del-10-de-enero_1798128540",
           "fecha": null,
-          "resumen": "La academia celeste ya trabaja en la planificación de la temporada 2027 junto a su nuevo entrenador, Cristian Díaz. Aunque el técnico se encuentra en Argentina, mantiene reuniones virtuales diarias con la dirigencia para definir el inicio de los entrenamientos y la conformación del plantel."
-        },
-        {
-          "id": "74b47f09f13c37ee",
-          "titulo": "Andrés Moreno, la nueva apuesta de Blooming",
-          "url": "https://diez.bo/futbol/andres-moreno-la-nueva-apuesta-de-blooming_1798126020",
-          "fecha": null,
           "resumen": null
         },
         {
           "id": "e828b545e425010f",
           "titulo": "Henry Vaca vuelve a la carga y exige que se ejecute el fallo contra Oriente Petrolero",
           "url": "https://diez.bo/futbol/henry-vaca-vuelve-a-la-carga-y-exige-que-se-ejecute-el-fallo-contra-oriente-petrolero_1798130543",
+          "fecha": null,
+          "resumen": null
+        },
+        {
+          "id": "74b47f09f13c37ee",
+          "titulo": "Andrés Moreno, la nueva apuesta de Blooming",
+          "url": "https://diez.bo/futbol/andres-moreno-la-nueva-apuesta-de-blooming_1798126020",
           "fecha": null,
           "resumen": null
         },
@@ -1932,41 +1946,6 @@
           "id": "ac9b8839f2e55d4a",
           "titulo": "Cristian Díaz y la dirigencia de Blooming, manos a la obra",
           "url": "https://diez.bo/futbol/cristian-diaz-y-la-dirigencia-de-blooming-manos-a-la-obra_1798115998",
-          "fecha": null,
-          "resumen": null
-        },
-        {
-          "id": "05b1d59f06bc3dbe",
-          "titulo": "La temporada 2027 comenzará con el torneo de grupos y dará dos premios a la Libertadores",
-          "url": "https://diez.bo/futbol/la-temporada-2027-comenzara-con-el-torneo-de-grupos-y-dara-dos-premios-a-la-libertadores_1798076875",
-          "fecha": null,
-          "resumen": null
-        },
-        {
-          "id": "512fd07ea551f1de",
-          "titulo": "¿Llega o no? Blooming aclara la situación de Patricio Rodríguez",
-          "url": "https://diez.bo/futbol/llega-o-no-blooming-aclara-la-situacion-de-patricio-rodriguez_1798043300",
-          "fecha": null,
-          "resumen": null
-        },
-        {
-          "id": "c440c29b43f26d06",
-          "titulo": "Todos contra todos: La FBF propone partido en campo neutral en caso de empate en el primer lugar",
-          "url": "https://diez.bo/futbol/todos-contra-todos-la-fbf-propone-partido-en-campo-neutral-en-caso-de-empate-en-el-primer-lugar_1798079648",
-          "fecha": null,
-          "resumen": null
-        },
-        {
-          "id": "ea1b25c934a91588",
-          "titulo": "Oriente, entre deudas y renovaciones: los jugadores esperan un acuerdo",
-          "url": "https://diez.bo/futbol/oriente-entre-deudas-y-renovaciones-los-jugadores-esperan-un-acuerdo_1798030104",
-          "fecha": null,
-          "resumen": null
-        },
-        {
-          "id": "bbeb5169df57a449",
-          "titulo": "Blooming comenzó a reforzarse: Diego Hoyos es el primero en llegar",
-          "url": "https://diez.bo/futbol/blooming-comenzo-a-reforzarse-diego-hoyos-es-el-primero-en-llegar_1798031195",
           "fecha": null,
           "resumen": null
         },
@@ -2005,8 +1984,8 @@
       "url_final": "https://www.reduno.com.bo/tag/futbol-boliviano",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-12-26T13:13:35-04:00",
-      "duracion_ms": 262,
+      "actualizado_en": "2026-12-27T13:42:02-04:00",
+      "duracion_ms": 247,
       "titulo_pagina": "Fútbol boliviano: Últimas noticias | Red Uno de Bolivia",
       "cantidad_tablas": 0,
       "cantidad_noticias": 25,
@@ -2203,8 +2182,8 @@
       "url_final": "https://deportes.reduno.com.bo/html/v3/htmlCenter/data/deportes/futbol/bolivia/statsCenter/teamsList.json",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-12-26T13:13:41-04:00",
-      "duracion_ms": 4025,
+      "actualizado_en": "2026-12-27T13:42:08-04:00",
+      "duracion_ms": 4427,
       "titulo_pagina": "Datos estructurados del fútbol boliviano",
       "cantidad_tablas": 0,
       "cantidad_noticias": 0,
@@ -61049,8 +61028,8 @@
       "url_final": "https://www.lostiempos.com/deportes/futbol",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-12-26T13:13:43-04:00",
-      "duracion_ms": 668,
+      "actualizado_en": "2026-12-27T13:42:09-04:00",
+      "duracion_ms": 212,
       "titulo_pagina": "Fútbol | Los Tiempos",
       "cantidad_tablas": 3,
       "cantidad_noticias": 0,
@@ -61062,24 +61041,24 @@
           "columnas": [],
           "filas": [
             [
-              "1 Envían por un mes al penal de Palmasola a la jueza Carla Lorena Áñez Ver más",
-              "2 China llama a Estados Unidos a dejar de amenazar a Cuba Ver más"
+              "1 Incendio en un inmueble del centro de Santa Cruz moviliza a los bomberos Ver más",
+              "2 Reforma judicial será anunciada el 4 de enero, según magistrada del TSJ Ver más"
             ],
             [
-              "3 Alerta naranja y amarilla en Bolivia: Senamhi advierte posibles desbordes de ríos Ver más",
-              "4 “¡Despierta, hombre!”: León XIV aboga por la dignidad y la paz ante las crisis en el mundo Ver más"
+              "3 Espinoza: \"La verdadera prueba del régimen económico será el precio de la gasolina, eliminar topes de tasas y las medidas sobre ingresos\" Ver más",
+              "4 En pleno acercamiento con EE. UU., Trump invita a Rodrigo Paz a cumbre de seguridad Ver más"
             ],
             [
-              "5 Lara envía felicitaciones a los buenos policías en Nochebuena Ver más",
-              "6 Samuel Doria Medina entrega regalos a los niños con cáncer y les da un mensaje de optimismo Ver más"
+              "5 El diario español El País destaca la iluminación navideña del Cristo de la Concordia entre las postales del mundo Ver más",
+              "6 Avistan buque de guerra de EE. UU. frente a la costa de Cuba Ver más"
             ],
             [
-              "7 Aviso ENDE Transmisión Ver más",
-              "8 La NASA comparte una imagen inédita de un árbol de Navidad hecho de estrellas Ver más"
+              "7 Fiscalía investiga nuevo caso de feminicidio en El Alto; cifra nacional asciende a 91 víctimas Ver más",
+              "8 Hospitales de cinco ciudades reportan el nacimiento de 18 bebés durante la Navidad Ver más"
             ],
             [
-              "9 El 4 de enero arranca la carrera para elegir al nuevo fiscal general del Estado Ver más",
-              "10 Velan al minero fallecido en Sorata que había prometido volver para Navidad Ver más"
+              "9 Tragedia en el norte de Ecuador: 17 personas mueren por deslizamientos de tierra tras las fuertes lluvias Ver más",
+              "10 Baja telón final de 2026: las estrellas del cine y la música que nos dejaron este 2026 Ver más"
             ]
           ]
         },
@@ -61089,11 +61068,11 @@
           "columnas": [],
           "filas": [
             [
-              "25/12/2026 País FFAA recuperan el cuerpo de un trabajador tras el vuelco de una barcaza en Tipuani Personal del Servicio de Búsqueda y Rescate de la Armada Boliviana (SBRAB) recuperó a las 14.15 de este viernes el cuerpo sin vida de Joel C. Z., de 30 años,... vista",
-              "25/12/2026 País Samuel Doria Medina entrega regalos a los niños con cáncer y les da un mensaje de optimismo El líder de Unidad Nacional y empresario Samuel Doria Medina, quien enfrenta una batalla contra el cáncer, se mostró empático con los niños con cáncer y les... vista",
+              "26/12/2026 País Reforma judicial será anunciada el 4 de enero, según magistrada del TSJ La estrategia para impulsar una reforma judicial será anunciada el próximo 4 de enero, durante la inauguración del año judicial, informó Miriam Rosell,... vista",
+              "26/12/2026 Seguridad Encuentran al soldado que había sido reportado como desaparecido en Pando El conscripto de 18 años que había sido reportado como desaparecido en Pando fue encontrado con vida en inmediaciones del barrio Avaroa, en la ciudad de Cobija... vista",
               "",
-              "24/12/2026 Mundo León XIV: que la \"paz de la Navidad\" se extienda por el mundo \"Salgamos de este encuentro con un nuevo fervor, para despojarnos de todo lo que nos impide escuchar la voz de Dios, de adorarlo en la belleza de su humanidad... vista",
-              "25/12/2026 País El 4 de enero arranca la carrera para elegir al nuevo fiscal general del Estado La Asamblea Legislativa Plurinacional (ALP) prevé poner en marcha el próximo 4 de enero de 2027 el proceso de selección y designación del nuevo fiscal general... vista"
+              "26/12/2026 País Tarija: Suman 13 muertes en medio de intenso calor; ocho ocurrieron con una sensación térmica de 56 °C En Tarija, la intensa ola de calor dejó al menos 13 muertes en los municipios de Bermejo y Villa Montes. Más de la mitad de los fallecimientos ocurrieron en... vista",
+              "26/12/2026 Seguridad Fiscalía investiga nuevo caso de feminicidio en El Alto; cifra nacional asciende a 91 víctimas El Ministerio Público investiga un nuevo caso de feminicidio en la ciudad de El Alto, donde Santusa T. A., de 44 años, perdió la vida de forma violenta. El... vista"
             ]
           ]
         },
@@ -61103,11 +61082,11 @@
           "columnas": [],
           "filas": [
             [
+              "El año 2026 quedará marcado en la historia del entretenimiento como el cierre de una era. A lo largo de doce meses, los... Ver más 26/12/2026 Farándula Baja telón final de 2026: las estrellas del cine y la música que nos dejaron este 2026",
               "Los años ochenta fueron una década de descubrimientos y de renacimientos. Eran tiempos de héroes y de villanos donde... Ver más 25/12/2026 Cine Recordando al último gigante, desde “gallo” del cine Ópera",
-              "Tras su fallecimiento a los 96 años, repasamos una filmografía irrepetible. De pistolero taciturno en el desierto de... Ver más 23/12/2026 Cine El último mito de Hollywood: 10 películas imprescindibles para entender el legado de Clint Eastwood",
               "",
-              "El actor y director Clint Eastwood, cuyas siete décadas de carrera le coronaron como el último titán del Hollywood... Ver más 23/12/2026 Cine Clint Eastwood, del cowboy macho al gran director de cine sobrio y humanista",
-              "El actor y exgobernador de California, Arnold Schwarzenegger, se despidió este martes de su amigo Clint Eastwood con un... Ver más 23/12/2026 Cine El adiós de un gigante a otro: Schwarzenegger despide a Clint Eastwood"
+              "Tras su fallecimiento a los 96 años, repasamos una filmografía irrepetible. De pistolero taciturno en el desierto de... Ver más 23/12/2026 Cine El último mito de Hollywood: 10 películas imprescindibles para entender el legado de Clint Eastwood",
+              "El actor y director Clint Eastwood, cuyas siete décadas de carrera le coronaron como el último titán del Hollywood... Ver más 23/12/2026 Cine Clint Eastwood, del cowboy macho al gran director de cine sobrio y humanista"
             ]
           ]
         }
@@ -61266,7 +61245,7 @@
       "datos_estructurados": null,
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.opinion.com.bo/tags/futbol-boliviano/",
       "datos_desde_cache": true,
-      "ultimo_intento_en": "2026-12-26T13:13:44-04:00"
+      "ultimo_intento_en": "2026-12-27T13:42:11-04:00"
     },
     {
       "id": "correo_del_sur_deporte",
@@ -61277,8 +61256,8 @@
       "url_final": "https://correodelsur.com/deporte/",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-12-26T13:13:45-04:00",
-      "duracion_ms": 261,
+      "actualizado_en": "2026-12-27T13:42:12-04:00",
+      "duracion_ms": 123,
       "titulo_pagina": "Deporte | Diario Correo del Sur",
       "cantidad_tablas": 0,
       "cantidad_noticias": 0,
@@ -61299,11 +61278,11 @@
       "url_final": "https://larazon.bo/Marcas/",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-12-26T13:13:51-04:00",
-      "duracion_ms": 4490,
+      "actualizado_en": "2026-12-27T13:42:18-04:00",
+      "duracion_ms": 4642,
       "titulo_pagina": "Marcas",
       "cantidad_tablas": 2,
-      "cantidad_noticias": 19,
+      "cantidad_noticias": 18,
       "cantidad_equipos": 0,
       "tablas": [
         {
@@ -61929,13 +61908,6 @@
           "resumen": null
         },
         {
-          "id": "0ce1275321b14cd8",
-          "titulo": "El golf boliviano tendrá 38 eventos para el 2027",
-          "url": "https://larazon.bo/marcas/2026/12/23/el-golf-boliviano-tendra-38-eventos-para-el-2027/",
-          "fecha": "diciembre 23, 2026 11:11",
-          "resumen": null
-        },
-        {
           "id": "149bcba84d1682b6",
           "titulo": "ABB golea y se mantiene, sin apuros, en la División Profesional",
           "url": "https://larazon.bo/marcas/2026/12/20/abb-golea-y-se-mantiene-sin-apuros-en-la-division-profesional/",
@@ -61971,10 +61943,10 @@
           "resumen": null
         },
         {
-          "id": "c2559af9378de4e5",
-          "titulo": "La selección boliviana de talla baja se va del Mundial sin jugar",
-          "url": "https://larazon.bo/marcas/2026/11/29/la-seleccion-boliviana-de-talla-baja-se-va-del-mundial-sin-jugar/",
-          "fecha": "noviembre 29, 2026 23:23",
+          "id": "0ce1275321b14cd8",
+          "titulo": "El golf boliviano tendrá 38 eventos para el 2027",
+          "url": "https://larazon.bo/marcas/2026/12/23/el-golf-boliviano-tendra-38-eventos-para-el-2027/",
+          "fecha": "diciembre 23, 2026 11:11",
           "resumen": null
         },
         {
@@ -62040,8 +62012,8 @@
       "url_final": "https://erbol.com.bo/deporte",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-12-26T13:13:53-04:00",
-      "duracion_ms": 719,
+      "actualizado_en": "2026-12-27T13:42:19-04:00",
+      "duracion_ms": 448,
       "titulo_pagina": "Deporte | Erbol",
       "cantidad_tablas": 1,
       "cantidad_noticias": 0,
@@ -62059,25 +62031,25 @@
               "Logran rescatar a los mineros atrapados en Sorata"
             ],
             [
+              "Espinoza: la verdadera prueba del régimen económico será el precio de la gasolina, eliminar topes de tasas y las medidas sobre ingresos"
+            ],
+            [
+              "Gobernación cruceña anuncia ayuda para policías destinados a San Matías en condiciones precarias"
+            ],
+            [
               "Dirigente obrero pide subir el salario mínimo a más de Bs 8.000"
             ],
             [
               "El Alto y Tarija registraron récord de temperatura alta este mes"
             ],
             [
-              "Sala Constitucional ordena a tres medios rectificar publicaciones sobre el empresario Diego Justiniano"
+              "\"XXXXX\": Tres medios rectifican publicaciones sobre Diego Justiniano en cumplimiento de fallo constitucional"
             ],
             [
               "Investigan violento robo de $us 20.000 y Bs 60.000 de un domicilio en La Paz"
             ],
             [
-              "\"XXXXX\": Tres medios rectifican publicaciones sobre Diego Justiniano en cumplimiento de fallo constitucional"
-            ],
-            [
-              "COD-Oruro alerta que se está desaprovechando la cotización de los minerales"
-            ],
-            [
-              "Ambientalistas de La Paz presentaron dos propuestas de conservación de áreas protegidas ante el gobierno municipal"
+              "Sala Constitucional ordena a tres medios rectificar publicaciones sobre el empresario Diego Justiniano"
             ]
           ]
         }
@@ -62097,15 +62069,36 @@
       "url_final": "https://elpais.bo/sections/view-deporte",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-12-26T13:13:55-04:00",
-      "duracion_ms": 515,
+      "actualizado_en": "2026-12-27T13:42:21-04:00",
+      "duracion_ms": 417,
       "titulo_pagina": "Campeón",
       "cantidad_tablas": 0,
-      "cantidad_noticias": 2,
+      "cantidad_noticias": 5,
       "cantidad_equipos": 0,
       "tablas": [],
       "secciones": [],
       "noticias": [
+        {
+          "id": "612cda4a71aa3754",
+          "titulo": "Cristiano conquista la Supercopa de Arabia y llega a 992 goles",
+          "url": "https://elpais.bo/deportes/20261224_cristiano-conquista-la-supercopa-de-arabia-y-llega-a-992-goles.html",
+          "fecha": null,
+          "resumen": null
+        },
+        {
+          "id": "0671b6fe32705a44",
+          "titulo": "La FBF propone tres torneos para la temporada 2027",
+          "url": "https://elpais.bo/deportes/20261224_la-fbf-propone-tres-torneos-para-la-temporada-2027.html",
+          "fecha": null,
+          "resumen": null
+        },
+        {
+          "id": "ca14d402113ab1d8",
+          "titulo": "Moisés Paniagua en la mira de un gigante del fútbol sudamericano",
+          "url": "https://elpais.bo/deportes/20261224_moises-paniagua-en-la-mira-de-un-gigante-del-futbol-sudamericano.html",
+          "fecha": null,
+          "resumen": null
+        },
         {
           "id": "fcbd311705cb78b6",
           "titulo": "Estos son los clubes bolivianos clasificados a la Libertadores",
