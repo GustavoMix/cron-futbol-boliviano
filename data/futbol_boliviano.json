@@ -1,14 +1,14 @@
 {
   "schema_version": 3,
-  "generado_en": "2026-12-31T15:23:42-04:00",
+  "generado_en": "2027-01-01T15:20:32-04:00",
   "zona_horaria": "America/La_Paz",
   "resumen": {
     "fuentes_configuradas": 20,
-    "fuentes_correctas": 19,
+    "fuentes_correctas": 18,
     "fuentes_parciales": 0,
-    "fuentes_con_error": 1,
+    "fuentes_con_error": 2,
     "tablas_extraidas": 19,
-    "noticias_extraidas": 166,
+    "noticias_extraidas": 169,
     "equipos_estructurados": 16
   },
   "fuentes": [
@@ -21,8 +21,8 @@
       "url_final": "https://fbf.com.bo/torneos/division-profesional/",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-12-31T15:23:03-04:00",
-      "duracion_ms": 485,
+      "actualizado_en": "2027-01-01T15:19:43-04:00",
+      "duracion_ms": 489,
       "titulo_pagina": "División Profesional - FBF",
       "cantidad_tablas": 2,
       "cantidad_noticias": 5,
@@ -310,8 +310,8 @@
       "url_final": "https://fbf.com.bo/torneos/copa-simon-bolivar/",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-12-31T15:23:04-04:00",
-      "duracion_ms": 165,
+      "actualizado_en": "2027-01-01T15:19:45-04:00",
+      "duracion_ms": 178,
       "titulo_pagina": "Copa Simón Bolívar - FBF",
       "cantidad_tablas": 0,
       "cantidad_noticias": 6,
@@ -375,8 +375,8 @@
       "url_final": "https://fbf.com.bo/torneos/lig-nacional-sub-19/",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-12-31T15:23:05-04:00",
-      "duracion_ms": 206,
+      "actualizado_en": "2027-01-01T15:19:46-04:00",
+      "duracion_ms": 231,
       "titulo_pagina": "Lig. Nacional Sub-19 - FBF",
       "cantidad_tablas": 5,
       "cantidad_noticias": 6,
@@ -836,8 +836,8 @@
       "url_final": "https://fbf.com.bo/torneos/lig-nacional-sub-16/",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-12-31T15:23:07-04:00",
-      "duracion_ms": 184,
+      "actualizado_en": "2027-01-01T15:19:48-04:00",
+      "duracion_ms": 204,
       "titulo_pagina": "Lig. Nacional Sub-16 - FBF",
       "cantidad_tablas": 5,
       "cantidad_noticias": 6,
@@ -1205,8 +1205,8 @@
       "url_final": "https://fbf.com.bo/noticias/",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-12-31T15:23:08-04:00",
-      "duracion_ms": 158,
+      "actualizado_en": "2027-01-01T15:19:49-04:00",
+      "duracion_ms": 170,
       "titulo_pagina": "Noticias - FBF",
       "cantidad_tablas": 0,
       "cantidad_noticias": 2,
@@ -1247,8 +1247,8 @@
       "url_final": "https://fbf.com.bo/selecciones/absoluta/",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-12-31T15:23:10-04:00",
-      "duracion_ms": 160,
+      "actualizado_en": "2027-01-01T15:19:50-04:00",
+      "duracion_ms": 171,
       "titulo_pagina": "Absoluta - FBF",
       "cantidad_tablas": 0,
       "cantidad_noticias": 6,
@@ -1312,8 +1312,8 @@
       "url_final": "https://fbf.com.bo/selecciones/bolivia-femenina/",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-12-31T15:23:11-04:00",
-      "duracion_ms": 147,
+      "actualizado_en": "2027-01-01T15:19:52-04:00",
+      "duracion_ms": 159,
       "titulo_pagina": "Bolivia Femenina - FBF",
       "cantidad_tablas": 0,
       "cantidad_noticias": 6,
@@ -1377,8 +1377,8 @@
       "url_final": "https://fbf.com.bo/?s=futbol+playa",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-12-31T15:23:13-04:00",
-      "duracion_ms": 770,
+      "actualizado_en": "2027-01-01T15:19:54-04:00",
+      "duracion_ms": 698,
       "titulo_pagina": "Has buscado futbol playa - FBF",
       "cantidad_tablas": 0,
       "cantidad_noticias": 12,
@@ -1482,7 +1482,7 @@
       "categoria": "club",
       "url": "https://www.bolivar.com.bo/Noticias",
       "url_final": "https://www.bolivar.com.bo/Noticias",
-      "estado": "ok",
+      "estado": "error",
       "codigo_http": 200,
       "actualizado_en": "2026-12-31T15:23:16-04:00",
       "duracion_ms": 1476,
@@ -1714,8 +1714,9 @@
         }
       ],
       "datos_estructurados": null,
-      "error": null,
-      "datos_desde_cache": false
+      "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://www.bolivar.com.bo/Noticias",
+      "datos_desde_cache": true,
+      "ultimo_intento_en": "2027-01-01T15:20:05-04:00"
     },
     {
       "id": "always_ready_noticias",
@@ -1726,8 +1727,8 @@
       "url_final": "https://alwaysready.bo/noticias/",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-12-31T15:23:17-04:00",
-      "duracion_ms": 559,
+      "actualizado_en": "2027-01-01T15:20:07-04:00",
+      "duracion_ms": 568,
       "titulo_pagina": "Club Always Ready » Noticias",
       "cantidad_tablas": 0,
       "cantidad_noticias": 5,
@@ -1784,8 +1785,8 @@
       "url_final": "https://futbol.unitel.bo/",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-12-31T15:23:19-04:00",
-      "duracion_ms": 254,
+      "actualizado_en": "2027-01-01T15:20:09-04:00",
+      "duracion_ms": 383,
       "titulo_pagina": "A Todo Deporte - El punto de encuentro de todos los fanÃ¡ticos",
       "cantidad_tablas": 0,
       "cantidad_noticias": 5,
@@ -1794,17 +1795,10 @@
       "secciones": [],
       "noticias": [
         {
-          "id": "ef783a5945040203",
-          "titulo": "Gustavo FlorentÃ­n no seguirÃ¡ en Oriente Petrolero: âYo cumplÃ­; ellos no cumplieronâ",
-          "url": "https://futbol.unitel.bo/division-profesional/gustavo-florentin-no-seguira-en-oriente-petrolero-yo-cumpli-ellos-no-cumplieron-CL25848912",
-          "fecha": "Hace 11 minutos",
-          "resumen": null
-        },
-        {
-          "id": "011aaeabfd186e61",
-          "titulo": "Jamir Berdecio se marcha de Oriente para firmar como refuerzo de Blooming",
-          "url": "https://futbol.unitel.bo/division-profesional/jamir-berdecio-se-marcha-de-oriente-para-firmar-como-refuerzo-de-blooming-AL25849867",
-          "fecha": "Hace 14 minutos",
+          "id": "323e53056d587d32",
+          "titulo": "Fallece Steve Stacey, primer futbolista negro en jugar en la liga de Inglaterra",
+          "url": "https://futbol.unitel.bo/futbol/fallece-steve-stacey-primer-futbolista-negro-en-jugar-en-la-liga-de-inglaterra-GK25859483",
+          "fecha": "Hace 5 horas",
           "resumen": null
         },
         {
@@ -1815,17 +1809,24 @@
           "resumen": null
         },
         {
-          "id": "42bedccd9fd9d79d",
-          "titulo": "Aurora refuerza su ofensiva con el fichaje del delantero VÃ­ctor Ãbrego",
-          "url": "https://futbol.unitel.bo/division-profesional/aurora-refuerza-su-ofensiva-con-el-fichaje-del-delantero-victor-abrego-FM25834155",
-          "fecha": "30/12/2026 19:53",
+          "id": "3ff758f6d9ff5724",
+          "titulo": "San Juan ante Oriente: Este es el fixture de la Copa de la DivisiÃ³n Profesional en 2027",
+          "url": "https://futbol.unitel.bo/division-profesional/san-juan-ante-oriente-este-es-el-fixture-de-la-copa-de-la-division-profesional-en-2027-MK25854855",
+          "fecha": "31/12/2026 20:08",
           "resumen": null
         },
         {
-          "id": "e79d9d8a6b598c9a",
-          "titulo": "Wilstermann inicia la operaciÃ³n âretornoâ con Venegas como nuevo tÃ©cnico",
-          "url": "https://futbol.unitel.bo/futbol/wilstermann-inicia-la-operacion-retorno-con-venegas-como-nuevo-tecnico-NN25829721",
-          "fecha": "30/12/2026 17:22",
+          "id": "21d673bf48a9b1dc",
+          "titulo": "Blooming asegura su arco con fichaje de RodrÃ­guez y la renovaciÃ³n de Almada",
+          "url": "https://futbol.unitel.bo/division-profesional/blooming-asegura-su-arco-con-fichaje-de-rodriguez-y-la-renovacion-de-almada-CK25854710",
+          "fecha": "31/12/2026 19:43",
+          "resumen": null
+        },
+        {
+          "id": "011aaeabfd186e61",
+          "titulo": "Jamir Berdecio se marcha de Oriente para firmar como refuerzo de Blooming",
+          "url": "https://futbol.unitel.bo/division-profesional/jamir-berdecio-se-marcha-de-oriente-para-firmar-como-refuerzo-de-blooming-AL25849867",
+          "fecha": "31/12/2026 15:05",
           "resumen": null
         }
       ],
@@ -1842,21 +1843,21 @@
       "url_final": "https://diez.bo/",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-12-31T15:23:20-04:00",
-      "duracion_ms": 373,
+      "actualizado_en": "2027-01-01T15:20:11-04:00",
+      "duracion_ms": 583,
       "titulo_pagina": "DIEZ | Noticias deportivas de Bolivia y el mundo",
       "cantidad_tablas": 0,
-      "cantidad_noticias": 19,
+      "cantidad_noticias": 21,
       "cantidad_equipos": 0,
       "tablas": [],
       "secciones": [],
       "noticias": [
         {
-          "id": "7f6e21352357a3f0",
-          "titulo": "Jamir Berdecio cruza la vereda y se convierte en nuevo jugador de Blooming",
-          "url": "https://diez.bo/futbol/jamir-berdecio-cruza-la-vereda-y-se-convierte-en-nuevo-jugador-de-blooming_1798738822",
+          "id": "5408e2d87d1e73d4",
+          "titulo": "Moisés Villarroel cambia de camiseta y refuerza el mediocampo de The Strongest",
+          "url": "https://diez.bo/futbol/moises-villarroel-cambia-de-camiseta-y-refuerza-el-mediocampo-de-the-strongest_1798828202",
           "fecha": null,
-          "resumen": "El volante de 24 años estampó su firma este jueves y dejó Oriente Petrolero para incorporarse a la academia celeste. Llega con experiencia internacional, recorrido en la selección boliviana y el visto bueno del entrenador Cristian Díaz."
+          "resumen": "Tras cerrar su segundo ciclo en Blooming, el volante nacional afrontará un nuevo desafío con el conjunto atigrado, que disputará la Copa Libertadores."
         },
         {
           "id": "ae22acb0a084770d",
@@ -1866,9 +1867,58 @@
           "resumen": null
         },
         {
+          "id": "a400f146238a6c8a",
+          "titulo": "“Dos años inolvidables”: Marc Enoumba le dice adiós a Blooming",
+          "url": "https://diez.bo/futbol/dos-anos-inolvidables-marc-enoumba-le-dice-adios-a-blooming_1798830057",
+          "fecha": null,
+          "resumen": null
+        },
+        {
+          "id": "0e65ec4c08ba3f9f",
+          "titulo": "Blooming oficializa a Gastón Rodríguez y renueva con Gustavo Almada",
+          "url": "https://diez.bo/futbol/blooming-oficializa-a-gaston-rodriguez-y-renueva-con-gustavo-almada_1798754739",
+          "fecha": null,
+          "resumen": null
+        },
+        {
+          "id": "700f8a80b0a3d4d1",
+          "titulo": "Oriente se desarma: Lovera, Vaca y Berdecio ya tienen nuevos destinos",
+          "url": "https://diez.bo/futbol/oriente-se-desarma-lovera-vaca-y-berdecio-ya-tienen-nuevos-destinos_1798758081",
+          "fecha": null,
+          "resumen": null
+        },
+        {
+          "id": "be99b74e40dd3d7d",
+          "titulo": "Luto en el fútbol: fallece Arthur Sales a los 24 años tras sufrir una lesión en un entrenamiento",
+          "url": "https://diez.bo/fuera-de-juego/luto-en-el-futbol-fallece-arthur-sales-a-los-24-anos-tras-sufrir-una-lesion-en-un-entrenamiento_1798827608",
+          "fecha": null,
+          "resumen": null
+        },
+        {
+          "id": "7f6e21352357a3f0",
+          "titulo": "Jamir Berdecio cruza la vereda y se convierte en nuevo jugador de Blooming",
+          "url": "https://diez.bo/futbol/jamir-berdecio-cruza-la-vereda-y-se-convierte-en-nuevo-jugador-de-blooming_1798738822",
+          "fecha": null,
+          "resumen": null
+        },
+        {
           "id": "b2841bcf3ac7e8d8",
           "titulo": "Blooming pagó toda su deuda, pero todavía espera que FIFA levante dos inhibiciones",
           "url": "https://diez.bo/futbol/blooming-pago-toda-su-deuda-pero-todavia-espera-que-fifa-levante-dos-inhibiciones_1798722006",
+          "fecha": null,
+          "resumen": null
+        },
+        {
+          "id": "01d15f08a412197d",
+          "titulo": "Dos ventanas de habilitación: así se moverá el mercado de pases en Bolivia",
+          "url": "https://diez.bo/futbol/dos-ventanas-de-habilitacion-asi-se-movera-el-mercado-de-pases-en-bolivia_1798721825",
+          "fecha": null,
+          "resumen": "La Federación Boliviana de Fútbol (FBF) comunicó oficialmente a los clubes de la División Profesional las fechas de los dos periodos de habilitación y transferencia de futbolistas para 2027."
+        },
+        {
+          "id": "8e3cb2992dccbe5c",
+          "titulo": "“Gracias, mi Blooming querido”: Menacho cerró su tercer ciclo en la academia",
+          "url": "https://diez.bo/futbol/gracias-mi-blooming-querido-menacho-cerro-su-tercer-ciclo-en-la-academia_1798739498",
           "fecha": null,
           "resumen": null
         },
@@ -1885,13 +1935,6 @@
           "url": "https://diez.bo/futbol/bolivar-ratifica-a-tres-de-su-columna-vertebral_1798724638",
           "fecha": null,
           "resumen": null
-        },
-        {
-          "id": "4da9702616422065",
-          "titulo": "El reinado de Messi continúa: fue elegido nuevamente el mejor de la MLS",
-          "url": "https://diez.bo/futbol/el-reinado-de-messi-continua-fue-elegido-nuevamente-el-mejor-de-la-mls_1798723759",
-          "fecha": null,
-          "resumen": "Lionel Messi volvió a ser elegido como el mejor futbolista de la MLS de Estados Unidos en la tradicional encuesta ‘América le responde a El País’, reafirmando su protagonismo en el fútbol del continente."
         },
         {
           "id": "38db194af67fe691",
@@ -1929,37 +1972,9 @@
           "resumen": null
         },
         {
-          "id": "152dd39531a535ca",
-          "titulo": "The Strongest refuerza su ataque con la incorporación de César Menacho",
-          "url": "https://diez.bo/futbol/the-strongest-refuerza-su-ataque-con-la-incorporacion-de-cesar-menacho_1798671364",
-          "fecha": null,
-          "resumen": null
-        },
-        {
           "id": "e0e4c8ffa0b66d83",
           "titulo": "Guabirá da por cerrado los fichajes",
           "url": "https://diez.bo/futbol/guabira-da-por-cerrado-los-fichajes_1798637601",
-          "fecha": null,
-          "resumen": null
-        },
-        {
-          "id": "0b3acaa4071539e6",
-          "titulo": "El fútbol brasileño consternado por la muerte de portero del Santos en un accidente marino",
-          "url": "https://diez.bo/futbol/el-futbol-brasileno-consternado-por-la-muerte-de-portero-del-santos-en-un-accidente-marino_1798645916",
-          "fecha": null,
-          "resumen": null
-        },
-        {
-          "id": "6ac067bbb1e98a0e",
-          "titulo": "Oriente Petrolero, lejos de su historia: así le fue desde que asumió Raldes",
-          "url": "https://diez.bo/futbol/oriente-petrolero-lejos-de-su-historia-asi-le-fue-desde-que-asumio-raldes_1798550618",
-          "fecha": null,
-          "resumen": null
-        },
-        {
-          "id": "31cfdcafadbb7be8",
-          "titulo": "Tres meses de salarios y un premio de 60.000 dólares: las deudas que reclaman los jugadores de Blooming",
-          "url": "https://diez.bo/futbol/malestar-en-blooming-por-las-deudas-salariales-en-pleno-mercado-de-pases_1798581359",
           "fecha": null,
           "resumen": null
         },
@@ -1998,8 +2013,8 @@
       "url_final": "https://www.reduno.com.bo/tag/futbol-boliviano",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-12-31T15:23:22-04:00",
-      "duracion_ms": 265,
+      "actualizado_en": "2027-01-01T15:20:12-04:00",
+      "duracion_ms": 295,
       "titulo_pagina": "Fútbol boliviano: Últimas noticias | Red Uno de Bolivia",
       "cantidad_tablas": 0,
       "cantidad_noticias": 24,
@@ -2189,8 +2204,8 @@
       "url_final": "https://deportes.reduno.com.bo/html/v3/htmlCenter/data/deportes/futbol/bolivia/statsCenter/teamsList.json",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-12-31T15:23:26-04:00",
-      "duracion_ms": 3486,
+      "actualizado_en": "2027-01-01T15:20:17-04:00",
+      "duracion_ms": 3639,
       "titulo_pagina": "Datos estructurados del fútbol boliviano",
       "cantidad_tablas": 0,
       "cantidad_noticias": 0,
@@ -61035,11 +61050,11 @@
       "url_final": "https://www.lostiempos.com/deportes/futbol",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-12-31T15:23:28-04:00",
-      "duracion_ms": 538,
+      "actualizado_en": "2027-01-01T15:20:19-04:00",
+      "duracion_ms": 902,
       "titulo_pagina": "Fútbol | Los Tiempos",
       "cantidad_tablas": 4,
-      "cantidad_noticias": 0,
+      "cantidad_noticias": 1,
       "cantidad_equipos": 0,
       "tablas": [
         {
@@ -61048,24 +61063,24 @@
           "columnas": [],
           "filas": [
             [
-              "1 Ramsés predice riadas y granizadas para enero y febrero: “Se puede llevar un centenar de vidas” Ver más",
-              "2 Disponen el cierre temporal de la Caverna Umajalanta para prevenir su deterioro Ver más"
+              "1 Encuentran el cuerpo de menor desaparecido tras rastrillaje en Camiri Ver más",
+              "2 Última reunión de Gabinete fue virtual y aprobó 6 decretos Ver más"
             ],
             [
-              "3 Las cábalas de Año Nuevo marcan el inicio de 2027 con sueños renovados Ver más",
-              "4 Hallan sin vida a Diógenes, arquero del Santos Ver más"
+              "3 El PGE 2027 entra en vigencia desde el viernes 1 de enero de acuerdo a normativa vigente Ver más",
+              "4 La vía nueva Cochabamba-Santa Cruz está habilitada Ver más"
             ],
             [
-              "5 Ola de calor en el norte de Argentina deja al menos 37 muertos Ver más",
-              "6 34 artistas nacionales impulsan el arte en miniatura en Cochabamba Ver más"
+              "5 Irán informa que 13 barcos impactaron minas en el estrecho de Ormuz Ver más",
+              "6 Lara cuestiona a Paz por poner en marcha el PGN 2027 sin debate legislativo Ver más"
             ],
             [
-              "7 Acribillan a mototaxista en Entre Ríos, en el trópico, con 55 impactos Ver más",
-              "8 Miedo y zozobra en Tipuani por el azote de las riadas Ver más"
+              "7 Suspenden declaración de exdiputada Laura Rojas por ausencia de fiscales Ver más",
+              "8 2027 será \"el año del despegue\", asegura el presidente Ver más"
             ],
             [
-              "9 Muere Peter Walker, el icónico rostro de los cigarros Marlboro a los 99 años Ver más",
-              "10 Fiscalía cita a Laura Rojas como testigo en caso contra Roger Mariaca Ver más"
+              "9 Deslizamientos interrumpen paso al oriente y la ABC realiza la limpieza Ver más",
+              "10 Acribillan a una pareja en Entre Ríos, en el trópico, a bordo de una vagoneta Ver más"
             ]
           ]
         },
@@ -61075,11 +61090,11 @@
           "columnas": [],
           "filas": [
             [
-              "31/12/2026 Economía El diésel vuelve a bajar y ahora está en Bs 16,86 el litro El litro de diésel volvió a bajar y desde este viernes el litro se encuentra en Bs 16,86, de acuerdo con la última actualización difundida por la Agencia... vista",
-              "31/12/2026 Seguridad Sicario acribilla a joven con 55 tiros en Entre Ríos; la Policía indaga los motivos Un hombre de 26 años fue encontrado muerto con heridas provocadas por 55 proyectiles de arma de fuego en el municipio de Entre Ríos, en el trópico de... vista",
+              "31/12/2026 Economía Ministro asegura que el GLP mantendrá su precio un año más “Las subvenciones no se están quitando”, declaró el titular de la cartera de Hidrocarburos y precisó que tanto la gasolina como el gas licuado continuarán con... vista",
+              "31/12/2026 País Última reunión de Gabinete fue virtual y aprobó 6 decretos El Ministerio de la Presidencia informó que “fue un espacio para evaluar los avances de la gestión 2026, revisar los desafíos pendientes y proyectar las... vista",
               "",
-              "31/12/2026 Economía Persisten las filas por gasolina y el Gobierno ratifica que no planea eliminar la subvención Cerca del comienzo de un nuevo año, el 2027, las filas de vehículos en las estaciones de servicio del eje central persisten y algunos surtidores han anunciado... vista",
-              "31/12/2026 País Riadas aíslan Tipuani y Defensa activa evacuación; todo el país está afectado Las intensas lluvias ocurridas en el norte del departamento de La Paz provocaron ayer el desborde del río Tipuani y filtraciones que mantienen bajo el agua a... vista"
+              "31/12/2026 País La vía nueva Cochabamba-Santa Cruz está habilitada La ABC despejó la carretera en los puntos obstruidos: Cristal Mayu, El Sillar y Villa Barrientos; Tránsito reforzó controles en la terminal de buses de... vista",
+              "31/12/2026 País El PGE 2027 entra en vigencia desde el viernes 1 de enero de acuerdo a normativa vigente De acuerdo con la normativa vigente, y dado que la Asamblea Legislativa Plurinacional (ALP) ingresó en receso sin tratar ni aprobar el Presupuesto General del... vista"
             ]
           ]
         },
@@ -61113,7 +61128,15 @@
         }
       ],
       "secciones": [],
-      "noticias": [],
+      "noticias": [
+        {
+          "id": "badff8bf62c9eb9a",
+          "titulo": "Deslizamientos interrumpen paso al oriente y la ABC realiza la limpieza",
+          "url": "https://www.lostiempos.com/actualidad/cochabamba/20261231/deslizamientos-interrumpen-paso-al-oriente-abc-realiza-limpieza",
+          "fecha": null,
+          "resumen": null
+        }
+      ],
       "datos_estructurados": null,
       "error": null,
       "datos_desde_cache": false
@@ -61266,7 +61289,7 @@
       "datos_estructurados": null,
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.opinion.com.bo/tags/futbol-boliviano/",
       "datos_desde_cache": true,
-      "ultimo_intento_en": "2026-12-31T15:23:29-04:00"
+      "ultimo_intento_en": "2027-01-01T15:20:20-04:00"
     },
     {
       "id": "correo_del_sur_deporte",
@@ -61277,8 +61300,8 @@
       "url_final": "https://correodelsur.com/deporte/",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-12-31T15:23:31-04:00",
-      "duracion_ms": 254,
+      "actualizado_en": "2027-01-01T15:20:22-04:00",
+      "duracion_ms": 319,
       "titulo_pagina": "Deporte | Diario Correo del Sur",
       "cantidad_tablas": 0,
       "cantidad_noticias": 0,
@@ -61299,8 +61322,8 @@
       "url_final": "https://larazon.bo/Marcas/",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-12-31T15:23:37-04:00",
-      "duracion_ms": 5144,
+      "actualizado_en": "2027-01-01T15:20:28-04:00",
+      "duracion_ms": 5089,
       "titulo_pagina": "Marcas",
       "cantidad_tablas": 2,
       "cantidad_noticias": 15,
@@ -61894,10 +61917,10 @@
       "secciones": [],
       "noticias": [
         {
-          "id": "306f90073747e9e9",
-          "titulo": "Brasil arrancará el 2027 con amistosos ante Polonia y Suecia",
-          "url": "https://larazon.bo/marcas/2026/12/30/brasil-arrancara-el-2027-con-amistosos-ante-polonia-y-suecia/",
-          "fecha": "diciembre 30, 2026 08:22",
+          "id": "48b4a09f909620b6",
+          "titulo": "En el primer semestre, el ajedrez boliviano tendrá 28 torneos",
+          "url": "https://larazon.bo/marcas/2027/01/01/en-el-primer-semestre-el-ajedrez-boliviano-tendra-28-torneos/",
+          "fecha": "enero 1, 2027 12:17",
           "resumen": null
         },
         {
@@ -62012,8 +62035,8 @@
       "url_final": "https://erbol.com.bo/deporte",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-12-31T15:23:41-04:00",
-      "duracion_ms": 2120,
+      "actualizado_en": "2027-01-01T15:20:30-04:00",
+      "duracion_ms": 707,
       "titulo_pagina": "Deporte | Erbol",
       "cantidad_tablas": 1,
       "cantidad_noticias": 0,
@@ -62028,28 +62051,28 @@
               "Evo propone reunirse con el Gobierno en Lauca Ñ para hablar de salud, educación, producción y coca"
             ],
             [
+              "Alcaldía remata en Bs 80.000 un vehículo embargado por deuda tributaria municipal"
+            ],
+            [
+              "Veltzé cuestiona que Bolivia se haya enfilado ayer con Putin y hoy con Trump; pide volver al no alineamiento"
+            ],
+            [
+              "Ante anuncio de movilización evista, el Gobierno advierte con operativos para mantener la tranquilidad"
+            ],
+            [
+              "YPFB proyecta traslado de una termoeléctrica del Trópico a Caranavi para aprovechar el gas de Mayaya"
+            ],
+            [
               "Hallan antenas Starlink en Palmasola y JP Velasco protesta \"no puede ser que presos tengan mejor internet que nosotros\""
             ],
             [
               "EEUU revoca ciudadanía al exembajador en Bolivia por ser espía de Cuba"
             ],
             [
-              "YPFB proyecta traslado de una termoeléctrica del Trópico a Caranavi para aprovechar el gas de Mayaya"
-            ],
-            [
-              "Veltzé cuestiona que Bolivia se haya enfilado ayer con Putin y hoy con Trump; pide volver al no alineamiento"
-            ],
-            [
               "Paz en el Escudo de las Américas: \"Vimos a nuestro país devastado y aislado del mundo como Cuba\""
             ],
             [
-              "Órgano Judicial, Fiscalía y Policía encabezan la lista de instituciones más denunciadas ante la Defensoría"
-            ],
-            [
-              "The Strongest desmiente cesión de derechos de Fabricio Quaglio"
-            ],
-            [
-              "Bomberos rescatan a una mujer del interior de un río en la zona Sur de La Paz"
+              "Ciudadano colombiano ya había amenazado de muerte a su suegro y cuñado, según fiscal"
             ]
           ]
         }
@@ -62069,7 +62092,7 @@
       "url_final": "https://elpais.bo/sections/view-deporte",
       "estado": "ok",
       "codigo_http": 200,
-      "actualizado_en": "2026-12-31T15:23:42-04:00",
+      "actualizado_en": "2027-01-01T15:20:32-04:00",
       "duracion_ms": 583,
       "titulo_pagina": "Campeón",
       "cantidad_tablas": 0,
